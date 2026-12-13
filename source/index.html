@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>西班牙留学指南（精修版）</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* p3 */
+.why .hero{height:74mm;margin-bottom:6mm}
+.why .grid{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.why .card{border-top:1.2mm solid var(--navy);min-height:47mm}
+.why .card:nth-child(2){border-top-color:var(--red)}
+.why .card:nth-child(3){border-top-color:var(--gold)}
+.why .card .k{font-family:Baskerville,Georgia,serif;font-size:8pt;letter-spacing:.2em;color:var(--gold-d);text-transform:uppercase;margin-bottom:1mm}
+.why ul{margin:0;padding-left:4.2mm}
+.why li{margin:0 0 1.2mm}
+/* p4 */
+.val .grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,1fr);gap:5mm;height:196mm}
+.val .card{display:flex;gap:4.4mm;padding:6mm 6mm 5mm;align-items:flex-start}
+.val .card .n{flex:none;width:9mm;height:9mm;border-radius:50%;background:var(--navy);color:#fff;font-family:Baskerville,Georgia,serif;font-size:11pt;display:flex;align-items:center;justify-content:center;margin-top:.6mm}
+.val .card:nth-child(4n+2) .n,.val .card:nth-child(4n+3) .n{background:var(--red)}
+.val .card p{font-size:9.8pt;line-height:1.75}
+.val .card h3{font-size:11.2pt;margin-bottom:1.6mm}
+.val .foot{margin-top:5mm}
+/* p5 */
+table.qs{width:100%;border-collapse:collapse;font-size:8.5pt;line-height:1.3;background:var(--paper);border-radius:1.6mm;overflow:hidden}
+table.qs th{background:var(--navy);color:#fff;font-weight:600;padding:2.2mm 2mm;text-align:left;font-size:8.1pt;letter-spacing:.03em}
+table.qs td{padding:1.42mm 2mm;border-bottom:.2mm solid #EEE7DA;vertical-align:middle}
+table.qs tr:nth-child(even) td{background:#FBF8F2}
+table.qs td.r,table.qs th.r{text-align:center;font-family:Baskerville,Georgia,serif;font-size:9pt}
+table.qs th.r{font-family:"PingFang SC";font-size:8.1pt}
+table.qs td.i{color:var(--mute);text-align:center;width:8mm;font-family:Baskerville,Georgia,serif}
+table.qs td.u{font-weight:600;color:var(--navy);white-space:nowrap;width:55mm}
+table.qs tr.hi td{background:#FBF0E3 !important}
+table.qs td.cn{color:#3E4656;font-size:8.1pt}
+table.qs .up{color:var(--mute);font-size:7.6pt}
+.qs-points{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin-top:5mm}
+.qs-points .card{padding:3.6mm 4.2mm}
+.qs-points .card p{font-size:8.7pt;line-height:1.62}
+.qs-points h3 .num{margin-right:1.6mm;font-size:12pt}
+/* p6 dorm */
+.dorm .intro{margin-bottom:5mm;font-size:9.4pt}
+.dorm .g{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:64mm 58mm 64mm;gap:3mm}
+/* p7 life */
+.life .g{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:48mm 48mm 48mm 50mm;gap:3mm}
+.life .txt{background:var(--navy);color:#fff;border-radius:1.2mm;padding:5mm;display:flex;flex-direction:column;justify-content:center}
+.life .txt h3{color:var(--gold);font-family:"Songti SC";font-size:12pt}
+.life .txt p{font-size:9pt;line-height:1.7;color:#EEF1F6}
+/* p8 adv */
+.adv .item{display:flex;gap:7mm;padding:13mm 0;border-bottom:.25mm solid var(--line)}
+.adv .item:first-of-type{padding-top:5mm}
+.adv .item .n{font-family:Baskerville,Georgia,serif;font-size:40pt;line-height:1;color:var(--gold);width:22mm;flex:none}
+.adv .item h2{font-size:16pt;margin-bottom:3mm}
+.adv .item p{font-size:10.8pt;line-height:1.9;color:#2C3444}
+.adv .band{position:absolute;left:0;right:0;bottom:0;height:62mm;background:var(--navy);color:#fff;padding:14mm 18mm 0}
+.adv .band .es{font-size:21pt;font-style:italic;color:var(--gold);letter-spacing:.02em}
+.adv .band .zh{font-family:"Songti SC";font-size:13pt;margin-top:3mm;letter-spacing:.12em;color:#F1E6CC}
+/* p9 process */
+.proc h2{display:flex;align-items:baseline;gap:3mm;margin-top:1mm;margin-bottom:3mm}
+.proc h2 small{font-family:"PingFang SC";font-weight:400;font-size:8.6pt;color:var(--mute)}
+.steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-bottom:11mm}
+.steps4 .s{background:var(--paper);border-radius:1.6mm;padding:4.4mm 4mm 4.6mm;min-height:46mm;position:relative;box-shadow:0 .3mm 1.2mm rgba(20,40,75,.08)}
+.steps4 .s .m{font-family:Baskerville,Georgia,serif;font-size:8.4pt;letter-spacing:.06em;color:#fff;background:var(--navy);display:inline-block;padding:.8mm 2.2mm;border-radius:4mm;margin-bottom:1.8mm}
+.steps4 .s:nth-child(2) .m{background:var(--red)} .steps4 .s:nth-child(3) .m{background:var(--gold-d)} .steps4 .s:nth-child(4) .m{background:#2F5A8A}
+.steps4 .s h3{font-size:10.8pt;margin-bottom:1.4mm}
+.steps4 .s p{font-size:8.9pt;line-height:1.7;color:#3A4252;text-align:left}
+.steps4.visa .s{border-top:1mm solid var(--navy)}
+.steps4.visa .s .k{font-family:Baskerville,Georgia,serif;color:var(--red);font-size:16pt;line-height:1;margin-bottom:1.5mm}
+.go{display:grid;grid-template-columns:repeat(5,1fr);gap:2mm;position:relative;margin-top:5mm}
+.go:before{content:"";position:absolute;left:10%;right:10%;top:7mm;height:.4mm;background:var(--gold)}
+.go .s{text-align:center;position:relative}
+.go .s .c{width:14mm;height:14mm;border-radius:50%;background:var(--navy);color:#fff;margin:0 auto 2.4mm;display:flex;align-items:center;justify-content:center;font-family:Baskerville,Georgia,serif;font-size:14pt;border:1mm solid var(--cream)}
+.go .s:nth-child(odd) .c{background:var(--red)}
+.go .s h3{font-size:10pt;margin-bottom:.6mm;text-align:center}
+.go .s p{font-size:8.2pt;line-height:1.5;color:#3A4252;text-align:center}
+/* p10 prep */
+.prep .stage{display:flex;gap:4mm;margin-bottom:3.6mm}
+.prep .stage .lab{flex:none;width:35mm;background:var(--navy);color:#fff;border-radius:1.6mm;padding:3.6mm 3mm;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.prep .stage:nth-of-type(2) .lab{background:var(--red)}
+.prep .stage:nth-of-type(3) .lab{background:var(--gold-d)}
+.prep .stage .lab b{color:#fff;font-family:"Songti SC";font-size:11.5pt;display:block;line-height:1.4}
+.prep .stage .lab span{font-size:7.8pt;opacity:.9;display:block;margin-top:1mm;line-height:1.4}
+.prep .stage .card{flex:1;padding:3.2mm 4.4mm}
+.prep dl{display:grid;grid-template-columns:11mm 1fr;margin:0;row-gap:1.1mm;font-size:9.3pt;line-height:1.65}
+.prep dt{color:var(--red);font-weight:600}
+.prep dd{margin:0}
+.prep .shots{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:47mm 47mm;gap:3mm;margin-top:5mm}
+/* p11-13 apply */
+.apply .blk{margin-bottom:6.5mm}
+.apply .blk>h2{background:var(--navy);color:#fff;display:inline-block;padding:1.6mm 4.4mm;border-radius:1.2mm;font-size:11.5pt;margin-bottom:3.4mm}
+.apply .blk.b2>h2{background:var(--red)}
+.apply .st{display:flex;gap:3.6mm;margin-bottom:3.8mm}
+.apply .st .n{flex:none;width:7.5mm;height:7.5mm;border-radius:50%;border:.4mm solid var(--navy);color:var(--navy);font-family:Baskerville,Georgia,serif;font-size:10.5pt;display:flex;align-items:center;justify-content:center;margin-top:.3mm}
+.apply .blk.b2 .st .n{border-color:var(--red);color:var(--red)}
+.apply .st h3{font-size:10.2pt;margin-bottom:.4mm}
+.apply .st p{font-size:9.4pt;line-height:1.72;color:#2C3444}
+.apply .box{border:.35mm solid var(--gold);background:#FBF3E2;border-radius:1.6mm;padding:3.6mm 4.4mm;font-size:8.6pt;line-height:1.66}
+.apply .box b{color:var(--gold-d)}
+.apply .src{margin-top:2.4mm}
+table.cmp{width:100%;border-collapse:collapse;background:var(--paper);font-size:8.8pt;line-height:1.5;margin-top:5mm;border-radius:1.6mm;overflow:hidden}
+table.cmp th{background:var(--navy);color:#fff;font-weight:600;padding:2.2mm 3mm;text-align:left;font-size:8.6pt}
+table.cmp th small{display:block;font-weight:400;font-family:Baskerville,Georgia,serif;font-style:italic;font-size:8pt;color:#E9D9B0}
+table.cmp td{padding:2mm 3mm;border-bottom:.2mm solid #EEE7DA}
+table.cmp td:first-child{font-weight:600;color:var(--navy);width:30mm}
+.apply .box+.box{margin-top:3.6mm}
+/* p14 visa */
+.visa .wrap{display:grid;grid-template-columns:1fr 62mm;gap:5mm}
+.visa .tips .card{display:flex;gap:3.6mm;margin-bottom:3.4mm;padding:3.6mm 4.2mm}
+.visa .tips .card .n{flex:none;font-family:Baskerville,Georgia,serif;font-size:19pt;line-height:1;color:var(--red);width:8mm}
+.visa .tips .card h3{font-size:10.2pt}
+.visa .tips .card p{font-size:8.8pt;line-height:1.62}
+.visa .side .ph-img{height:118mm}
+.visa .side .fact{background:var(--navy);color:#fff;border-radius:1.6mm;padding:4mm;margin-top:4mm}
+.visa .side .fact b{color:var(--gold);display:block;font-family:Baskerville,Georgia,serif;font-weight:400;font-size:19pt;line-height:1.2}
+.visa .side .fact span{font-size:8.2pt;line-height:1.55;display:block;color:#E9EDF4}
+.visa .side .fact+.fact{background:var(--red)}
+.visa .side .fact+.fact b{color:#fff}
+/* p16 salamanca */
+.usal .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-bottom:5mm}
+.usal .stats div{background:var(--navy);color:#fff;border-radius:1.6mm;padding:3mm 3.4mm}
+.usal .stats div:nth-child(2){background:var(--red)}
+.usal .stats div:nth-child(3){background:var(--gold-d)}
+.usal .stats b{display:block;color:#fff;font-family:Baskerville,Georgia,serif;font-weight:400;font-size:19pt;line-height:1.15}
+.usal .stats span{font-size:7.8pt;opacity:.92}
+.usal .cols{display:grid;grid-template-columns:1fr 66mm;gap:5.5mm}
+.usal .sec{margin-bottom:4.2mm}
+.usal .sec p{font-size:9.1pt;line-height:1.72}
+.usal .side .ph-img{height:82mm}
+.usal .side .quote{margin-top:4mm;border-left:.8mm solid var(--gold);padding:1mm 0 1mm 4mm;font-family:"Songti SC";font-size:10.4pt;color:var(--navy);line-height:1.7}
+.usal .side .quote .es{display:block;font-style:italic;font-size:9pt;color:var(--gold-d);margin-top:1.5mm;line-height:1.4}
+/* p17 */
+.adv2 .lead{font-size:10pt;line-height:1.85;margin-bottom:7mm}
+.adv2 .cols{display:grid;grid-template-columns:1fr 70mm;gap:6mm;align-items:start}
+.adv2 .it{display:flex;gap:4mm;margin-bottom:6mm}
+.adv2 .it .n{flex:none;width:9mm;height:9mm;background:var(--red);color:#fff;border-radius:1.4mm;display:flex;align-items:center;justify-content:center;font-family:Baskerville,Georgia,serif;font-size:12pt}
+.adv2 .it:nth-child(even) .n{background:var(--navy)}
+.adv2 .it h3{font-size:10.8pt;margin-bottom:.6mm}
+.adv2 .it p{font-size:9.5pt;line-height:1.75}
+.adv2 .circ{width:70mm;height:70mm;border-radius:50%;overflow:hidden;border:2mm solid var(--paper);box-shadow:0 0 0 .4mm var(--gold)}
+.adv2 .circ img{width:100%;height:100%;object-fit:cover;display:block}
+.adv2 .side .cap{margin-top:3mm}
+.adv2 .row{display:grid;grid-template-columns:repeat(3,1fr);gap:4.4mm;margin-top:7mm}
+.adv2 .row .card{font-size:8.9pt;line-height:1.66;padding:4.4mm 4.6mm;text-align:left}
+.adv2 .row .card .k{font-family:Baskerville,Georgia,serif;font-size:8pt;letter-spacing:.2em;color:var(--gold-d);text-transform:uppercase;margin-bottom:1mm}
+/* p18 other unis opener */
+.others .photo{position:absolute;left:0;top:0;width:210mm;height:126mm}
+.others .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.others .photo .lab{position:absolute;left:18mm;bottom:3.5mm;font-size:7.2pt;color:#fff;text-shadow:0 0 1.5mm rgba(0,0,0,.8),0 0 .5mm rgba(0,0,0,.8);letter-spacing:.08em}
+.others .lower{position:absolute;left:0;top:126mm;width:210mm;height:171mm;background:var(--navy);color:#fff;padding:12mm 18mm 0}
+.others .lower .eyebrow{font-family:Baskerville,Georgia,serif;letter-spacing:.3em;font-size:9pt;color:var(--gold);text-transform:uppercase}
+.others .lower h1{font-family:"Songti SC";font-weight:700;font-size:28pt;letter-spacing:.1em;margin:3mm 0 9mm;line-height:1.3}
+.others .regions{display:grid;grid-template-columns:1.25fr 1fr;gap:6mm}
+.others .reg{margin-bottom:5mm}
+.others .reg .rn{font-family:"Songti SC";font-size:11pt;color:var(--gold);border-bottom:.25mm solid rgba(255,255,255,.25);padding-bottom:1.4mm;margin-bottom:2mm;letter-spacing:.06em}
+.others .reg .u{display:flex;justify-content:space-between;font-size:10pt;line-height:2.25;color:#F0F2F6}
+.others .reg .u span{font-family:Baskerville,Georgia,serif;color:rgba(255,255,255,.7);font-size:9pt}
+.others .lower .note{color:rgba(255,255,255,.6);margin-top:1mm}
+/* p19-22 universities */
+.uni{height:121mm;display:flex;flex-direction:column}
+.uni+.uni{margin-top:6mm;padding-top:6mm;border-top:.3mm solid var(--line)}
+.uni .top{display:flex;align-items:baseline;gap:3mm;margin-bottom:1.6mm}
+.uni .top h2{font-size:15.5pt;margin:0}
+.uni .top .es{font-style:italic;font-size:10pt;color:var(--gold-d)}
+.uni .tags{margin-bottom:2.4mm}
+.uni .body{display:grid;grid-template-columns:64mm 1fr;gap:5mm;flex:1;min-height:0}
+.uni .body .ph-img{height:100%}
+.uni .body p{font-size:9.7pt;line-height:1.85;margin-bottom:3.4mm;text-align:left}
+.uni .body ul{margin:0;padding-left:4mm;font-size:9.4pt;line-height:1.75}
+.uni .body li{margin-bottom:1.6mm}
+.uni .body li::marker{color:var(--red)}
+.uni h4{font-size:9pt;color:var(--red);margin:0 0 1.4mm;font-weight:600;letter-spacing:.06em}
+/* p23 letters */
+.letters .g{display:grid;grid-template-columns:repeat(3,1fr);gap:4.6mm 5mm}
+.letters .doc{background:#fff;border:.25mm solid #DDD3C0;box-shadow:0 .6mm 2mm rgba(0,0,0,.12);height:82mm;overflow:hidden}
+.letters .doc img{width:100%;height:100%;object-fit:contain;object-position:center top;display:block}
+.letters .wide{grid-column:1/4}
+.letters .wide .doc{height:auto}
+.letters .wide .doc img{height:auto}
+.letters .cap{text-align:left;margin-top:1.6mm;line-height:1.45;font-size:7.5pt}
+.letters .cap b{display:block;font-size:8.2pt}
+/* p24 certs */
+.certs .g{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:4mm}
+.certs .doc{background:#fff;box-shadow:0 .8mm 2.6mm rgba(0,0,0,.16);border:.25mm solid #D9E2EA}
+.certs .doc img{width:100%;display:block}
+.certs .cap{text-align:left;line-height:1.5;margin-top:2.2mm}
+.certs .cap b{display:block;font-size:8.6pt}
+.certs .explain{margin-top:10mm}
+.certs .explain .card{display:flex;gap:4mm;margin-bottom:3.4mm;padding:3.6mm 4.4mm}
+.certs .explain .card .n{flex:none;font-family:Baskerville,Georgia,serif;font-size:17pt;line-height:1;color:var(--red);width:7mm}
+.certs .explain .card p{font-size:9pt;line-height:1.66}
+/* p25 fees */
+table.fee{width:100%;border-collapse:collapse;background:var(--paper);font-size:8.8pt;line-height:1.5;border-radius:1.6mm;overflow:hidden}
+table.fee th{background:var(--navy);color:#fff;font-weight:600;padding:2.4mm 3mm;text-align:left;font-size:8.6pt}
+table.fee td{padding:2.5mm 3mm;border-bottom:.2mm solid #EEE7DA;vertical-align:middle}
+table.fee td.a,table.fee th.a{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.fee td.n{font-weight:600;color:var(--navy);width:40mm}
+table.fee td.d{color:#3A4252;font-size:8.5pt}
+table.fee tr.tot td{background:#FBF0E3;font-weight:700;color:var(--red);font-size:10pt;border-bottom:0}
+.fees .note{margin-top:3mm}
+.fees .mk{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-top:7mm;height:66mm}
+/* p26 tips */
+.tips2 .it{display:flex;gap:5mm;padding:7mm 0;border-bottom:.25mm solid var(--line)}
+.tips2 .it .ic{flex:none;width:15mm;height:15mm;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center}
+.tips2 .it:nth-child(even) .ic{background:var(--red)}
+.tips2 .it .ic svg{width:8mm;height:8mm;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tips2 .it h2{font-size:13.5pt;margin-bottom:1.2mm}
+.tips2 .it p{font-size:9.6pt;line-height:1.8}
+.tips2 .es-q{font-family:Baskerville,Georgia,serif;font-style:italic;color:var(--red)}
+.tips2 .phr{margin-top:7mm}
+.tips2 .phr table{width:100%;border-collapse:collapse;font-size:9pt}
+.tips2 .phr td{padding:1.8mm 2mm;border-bottom:.2mm dashed var(--line)}
+.tips2 .phr td.e{font-family:Baskerville,Georgia,serif;font-size:10.4pt;color:var(--navy);width:55%}
+/* p27 back */
+.back{background:var(--navy);color:#fff;text-align:center}
+.back .poem{position:absolute;left:24mm;right:24mm;top:52mm;font-family:"Songti SC";font-size:13.6pt;line-height:2.15;letter-spacing:.1em;color:#F1E6CC;text-align:center}
+.back .hello{position:absolute;left:0;right:0;top:132mm}
+.back .hello .zh{font-family:"Songti SC";font-weight:700;font-size:20pt;letter-spacing:.14em}
+.back .hello .es{font-style:italic;font-size:24pt;color:var(--gold);margin-top:3mm}
+.back .stripe{position:absolute;left:85mm;width:40mm;top:122mm;height:1.6mm;background:linear-gradient(90deg,var(--red) 0 33%,var(--gold) 33% 67%,var(--red) 67%)}
+.back .qr{position:absolute;left:77.5mm;top:178mm;width:55mm;background:#fff;border-radius:2.4mm;padding:4mm 4mm 3mm}
+.back .qr img{width:100%;display:block}
+.back .qr div{color:var(--navy);font-size:8.6pt;margin-top:1.6mm;letter-spacing:.12em}
+.back .credit{position:absolute;left:22mm;right:22mm;bottom:12mm;font-size:6.8pt;line-height:1.7;color:rgba(255,255,255,.55);text-align:center}
+</style>
+</head>
+<body>
+
+<!-- ============ 1 封面 ============ -->
+<section class="page cover">
+  <div class="photo"><img src="assets/cover.jpg" alt=""></div>
+  <div class="stripe"></div>
+  <div class="body">
+    <div class="eyebrow">Guía para estudiar en España</div>
+    <h1>西班牙留学指南</h1>
+    <div class="tagline">开启精彩留学之旅<br>斩获高含金量本硕博学位</div>
+    <div class="keys"><span>费用适中</span><span>学制高效</span><span>学历国际认可</span></div>
+  </div>
+  <div class="foot"><span>封面：萨拉曼卡罗马桥与大教堂</span><span class="es">Salamanca · España</span></div>
+</section>
+
+<!-- ============ 2 目录 ============ -->
+<section class="page toc">
+  <div class="side">
+    <div class="big">目<br>录</div>
+    <div class="es">Índice</div>
+    <div class="q">为什么<br>要选择西班牙？<small>¿Por qué estudiar en España?</small></div>
+  </div>
+  <div class="list">
+    <div class="item"><span class="n">01</span><span class="t">西班牙留学含金量<small>Por qué España</small></span><span class="p">03–05</span></div>
+    <div class="item"><span class="n">02</span><span class="t">学生住宿与学习生活<small>Alojamiento y vida estudiantil</small></span><span class="p">06–07</span></div>
+    <div class="item"><span class="n">03</span><span class="t">我们的优势<small>Nuestras ventajas</small></span><span class="p">08</span></div>
+    <div class="item"><span class="n">04</span><span class="t">留学申请流程与语言预科<small>Proceso y curso preparatorio</small></span><span class="p">09–10</span></div>
+    <div class="item"><span class="n">05</span><span class="t">本科、硕士、博士申请流程<small>Grado, máster y doctorado</small></span><span class="p">11–13</span></div>
+    <div class="item"><span class="n">06</span><span class="t">签证与居留注意事项<small>Visado y residencia</small></span><span class="p">14</span></div>
+    <div class="item"><span class="n">07</span><span class="t">以萨拉曼卡大学为例<small>Universidad de Salamanca</small></span><span class="p">15–17</span></div>
+    <div class="item"><span class="n">08</span><span class="t">其他合作院校<small>Otras universidades</small></span><span class="p">18–22</span></div>
+    <div class="item"><span class="n">09</span><span class="t">成功案例展示<small>Éxitos destacados</small></span><span class="p">23–24</span></div>
+    <div class="item"><span class="n">10</span><span class="t">留学费用明细<small>Costes orientativos</small></span><span class="p">25</span></div>
+    <div class="item"><span class="n">11</span><span class="t">出国温馨提示<small>Consejos prácticos</small></span><span class="p">26</span></div>
+    <p class="upd">本手册中的政策、排名与收费信息更新至 2026 年 12 月，均以西班牙政府、各大学及相关机构最新公布为准。</p>
+  </div>
+</section>
+
+<!-- ============ 3 含金量 ============ -->
+<section class="page std why">
+  <header class="ph"><div class="eyebrow">01 · Por qué España</div><h1>西班牙留学含金量</h1><div class="sub">全球认可的学历</div><div class="rule"><i></i><i></i></div></header>
+  <div class="ph-img hero"><img src="assets/alicante.jpg" alt=""></div>
+  <div class="grid">
+    <div class="card"><div class="k">Títulos</div><h2>学历与体系优势</h2>
+      <ul><li>西班牙属于欧洲高等教育区（博洛尼亚体系），采用欧洲通用的 ECTS 学分，学位在欧洲及世界各国认可度高。</li>
+      <li>中西两国 2007 年签署高等教育学历学位互认协议，正规学历可在教育部留学服务中心办理认证。</li></ul></div>
+    <div class="card"><div class="k">Idioma y empleo</div><h2>语言与就业竞争力</h2>
+      <ul><li>西班牙语母语人口约 5 亿，是 20 多个国家和地区的官方语言。</li>
+      <li>“西班牙语 + 专业”双重优势，成为复合型国际人才。</li></ul></div>
+    <div class="card"><div class="k">Movilidad</div><h2>跨国生活学习便利</h2>
+      <ul><li>持西班牙学生居留卡（TIE）和有效护照，可在申根区其他国家短期旅行（任意 180 天内累计不超过 90 天）。</li>
+      <li>在欧洲腹地学习，畅游欧洲更便利。</li></ul></div>
+    <div class="card"><div class="k">Valor añadido</div><h2>留学价值的多元视角</h2>
+      <ul><li>留学的价值不止一纸文凭，还包括语言能力、国际视野和独立生活能力的全面提升。</li></ul></div>
+  </div>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">03</span></footer>
+</section>
+
+<!-- ============ 4 性价比 ============ -->
+<section class="page std val">
+  <header class="ph"><div class="eyebrow">01 · Por qué España</div><h1>留学性价比高</h1><div class="sub">投入适中，回报长远</div><div class="rule"><i></i><i></i></div></header>
+  <div class="grid">
+    <div class="card"><div class="n">1</div><div><h3>学费相对友好</h3><p>公立大学按学分收费，标准由各自治区政府每年公布，总体明显低于英美等热门留学国家。公立大学一年制官方硕士（60 学分）学费大致在 800 至 5,000 余欧元之间，因自治区、专业和学生身份而异；私立大学另计。</p></div></div>
+    <div class="card"><div class="n">2</div><div><h3>生活成本可控</h3><p>生活成本在西欧国家中处于适中水平，中小城市更低。签证要求的生活费证明为每月 600 欧元（2026 年标准）。</p></div></div>
+    <div class="card"><div class="n">3</div><div><h3>学制高效</h3><p>官方硕士多为 60 学分、一年制，可快速完成学业，更早进入职场积累经验；也有 90—120 学分的一年半至两年项目。</p></div></div>
+    <div class="card"><div class="n">4</div><div><h3>学历互认</h3><p>中西两国签有高等教育学历学位互认协议，西班牙官方学位回国可申请教育部留学服务中心认证。</p></div></div>
+    <div class="card"><div class="n">5</div><div><h3>语言增值</h3><p>掌握西班牙语这一国际通用语言，就业面更广，长期回报可观。</p></div></div>
+    <div class="card"><div class="n">6</div><div><h3>合法兼职</h3><p>2025 年 5 月起，就读本科、硕士、博士的学生可在不影响学业的前提下每周工作最多 30 小时，无需另办工作许可，有效减轻生活负担。</p></div></div>
+    <div class="card"><div class="n">7</div><div><h3>申根便利</h3><p>持学生居留卡可在申根区短期旅行，低成本游览欧洲，拓宽国际视野。</p></div></div>
+    <div class="card"><div class="n">8</div><div><h3>申请友好</h3><p>院校和专业选择丰富，硕士以材料审核为主、无需统一入学考试，普通家庭也能实现欧洲留学梦。</p></div></div>
+  </div>
+  <p class="note foot">注：学费标准见各自治区 2025—26 学年公共价格规定，例如卡斯蒂利亚-莱昂大区（萨拉曼卡大学所在地）官方硕士约 16—26 欧元/学分，马德里大区对非欧盟学生官方硕士约 84 欧元/学分。兼职规定依据西班牙《外国人法实施条例》（第 1155/2024 号王室法令，2025 年 5 月 20 日起施行）。具体以学校和政府最新公告为准。</p>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">04</span></footer>
+</section>
+
+<!-- ============ 5 QS ============ -->
+<section class="page std">
+  <header class="ph"><div class="eyebrow">01 · Rankings QS</div><h1>西班牙大学 QS 世界排名</h1><div class="sub">与国内高校横向对比</div><div class="rule"><i></i><i></i></div></header>
+  <table class="qs">
+    <thead><tr><th style="width:8mm"></th><th>西班牙大学</th><th class="r" style="width:19mm">QS 2027</th><th class="r" style="width:19mm">QS 2026</th><th>排名相近的中国大陆高校（QS 2027）</th></tr></thead>
+    <tbody>
+      <tr><td class="i">1</td><td class="u">巴塞罗那大学</td><td class="r">=165</td><td class="r">160</td><td class="cn">同济大学 146　武汉大学 =165</td></tr>
+      <tr><td class="i">2</td><td class="u">马德里康普顿斯大学</td><td class="r">199</td><td class="r">=187</td><td class="cn">哈尔滨工业大学 190</td></tr>
+      <tr><td class="i">3</td><td class="u">巴塞罗那自治大学</td><td class="r">211</td><td class="r">172</td><td class="cn">—</td></tr>
+      <tr><td class="i">4</td><td class="u">马德里自治大学</td><td class="r">226</td><td class="r">206</td><td class="cn">天津大学 =235　北京师范大学 =237</td></tr>
+      <tr><td class="i">5</td><td class="u">庞培法布拉大学</td><td class="r">263</td><td class="r">=265</td><td class="cn">中山大学 =258</td></tr>
+      <tr><td class="i">6</td><td class="u">纳瓦拉大学</td><td class="r">=279</td><td class="r">=262</td><td class="cn">西安交通大学 =296</td></tr>
+      <tr><td class="i">7</td><td class="u">马德里卡洛斯三世大学</td><td class="r">=314</td><td class="r">301</td><td class="cn">四川大学 =300　华中科技大学 307</td></tr>
+      <tr><td class="i">8</td><td class="u">马德里理工大学</td><td class="r">=364</td><td class="r">=334</td><td class="cn">东南大学 =335　华南理工大学 =342</td></tr>
+      <tr><td class="i">9</td><td class="u">加泰罗尼亚理工大学</td><td class="r">=434</td><td class="r">=392</td><td class="cn">—</td></tr>
+      <tr><td class="i">10</td><td class="u">瓦伦西亚理工大学</td><td class="r">=434</td><td class="r">422</td><td class="cn">—</td></tr>
+      <tr><td class="i">11</td><td class="u">IE 大学（私立）</td><td class="r">446</td><td class="r">438</td><td class="cn">—</td></tr>
+      <tr class="hi"><td class="i">12</td><td class="u">格拉纳达大学</td><td class="r">=447</td><td class="r">=401</td><td class="cn">—</td></tr>
+      <tr><td class="i">13</td><td class="u">瓦伦西亚大学</td><td class="r">=449</td><td class="r">=430</td><td class="cn">—</td></tr>
+      <tr><td class="i">14</td><td class="u">拉蒙尤以大学（私立）</td><td class="r">=474</td><td class="r">=436</td><td class="cn">—</td></tr>
+      <tr><td class="i">15</td><td class="u">塞维利亚大学</td><td class="r">=485</td><td class="r">=469</td><td class="cn">—</td></tr>
+      <tr class="hi"><td class="i">16</td><td class="u">萨拉曼卡大学</td><td class="r">=560</td><td class="r">=526</td><td class="cn">中国人民大学 =521</td></tr>
+      <tr><td class="i">17</td><td class="u">圣地亚哥-德孔波斯特拉大学</td><td class="r">=629</td><td class="r">=628</td><td class="cn">—</td></tr>
+      <tr><td class="i">18</td><td class="u">科米利亚斯主教大学（私立）</td><td class="r">=643</td><td class="r">581</td><td class="cn">—</td></tr>
+      <tr><td class="i">19</td><td class="u">巴斯克大学</td><td class="r">=677</td><td class="r">=624</td><td class="cn">—</td></tr>
+      <tr><td class="i">20</td><td class="u">萨拉戈萨大学</td><td class="r">701–710</td><td class="r">=638</td><td class="cn">苏州大学 711–720</td></tr>
+      <tr><td class="i">21</td><td class="u">阿尔卡拉大学</td><td class="r">731–740</td><td class="r">=697</td><td class="cn">兰州大学 721–730</td></tr>
+    </tbody>
+  </table>
+  <div class="qs-points">
+    <div class="card"><h3><span class="num">01</span>名校排名与国内重点高校相当</h3><p>西班牙排名靠前的大学在 QS 2027 中位于 160—500 名区间，与武汉大学、哈尔滨工业大学、中山大学、华中科技大学等国内重点高校处在相近区间，学术资源和教育质量有保障。</p></div>
+    <div class="card"><h3><span class="num">02</span>留学性价比优势显著</h3><p>相较国内同层次名校激烈的升学竞争，西班牙公立大学硕士以材料审核为主，学制多为一年，费用适中，适合追求名校平台又注重成本的学生。</p></div>
+  </div>
+  <p class="note" style="margin-top:3mm">数据来源：QS World University Rankings 2027（2026 年 6 月发布）及 2026 版；“=”表示并列。排名每年变化，仅供参考，选校请综合专业实力、城市和费用。</p>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">05</span></footer>
+</section>
+
+<!-- ============ 6 住宿 ============ -->
+<section class="page std dorm">
+  <header class="ph"><div class="eyebrow">02 · Alojamiento</div><h1>学生住宿环境</h1><div class="sub">学生公寓 · 寄宿家庭 · 合租公寓</div><div class="rule"><i></i><i></i></div></header>
+  <p class="intro">可根据预算和生活习惯选择学生公寓、寄宿家庭或合租公寓。我们协助预订住宿并审核租房合同，让你一落地就有安心的家。以下为部分住宿环境示例。</p>
+  <div class="g">
+    <div class="ph-img" style="grid-column:1/5;grid-row:1"><img src="assets/dorm4.jpg" alt=""></div>
+    <div class="ph-img" style="grid-column:5/7;grid-row:1/3"><img src="assets/dorm2.jpg" alt=""></div>
+    <div class="ph-img" style="grid-column:1/5;grid-row:2"><img src="assets/dorm3.jpg" alt=""></div>
+    <div class="ph-img" style="grid-column:1/4;grid-row:3"><img src="assets/dorm1.jpg" alt=""></div>
+    <div class="ph-img" style="grid-column:4/7;grid-row:3"><img src="assets/dorm5.jpg" alt="" style="object-position:50% 60%"></div>
+  </div>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">06</span></footer>
+</section>
+
+<!-- ============ 7 学习生活 ============ -->
+<section class="page std life">
+  <header class="ph"><div class="eyebrow">02 · Vida estudiantil</div><h1>学习与校园生活</h1><div class="sub">在课堂与城市中沉浸式学习</div><div class="rule"><i></i><i></i></div></header>
+  <div class="g">
+    <div class="ph-img" style="grid-column:1/4;grid-row:1"><img src="assets/life7.jpg" alt=""></div>
+    <div class="ph-img" style="grid-column:4/7;grid-row:1"><img src="assets/life5.jpg" alt="" style="object-position:50% 35%"></div>
+    <div class="ph-img" style="grid-column:1/4;grid-row:2"><img src="assets/life6.jpg" alt=""></div>
+    <div class="ph-img" style="grid-column:4/7;grid-row:2"><img src="assets/life2.jpg" alt="" style="object-position:50% 30%"></div>
+    <div class="ph-img" style="grid-column:1/4;grid-row:3"><img src="assets/life1.jpg" alt=""></div>
+    <div class="ph-img" style="grid-column:4/7;grid-row:3"><img src="assets/life3.jpg" alt=""></div>
+    <div class="ph-img" style="grid-column:1/5;grid-row:4"><img src="assets/life4.jpg" alt=""></div>
+    <div class="txt" style="grid-column:5/7;grid-row:4"><h3>校园活动</h3><p>参加学校组织的社团、参观、文化体验等活动，结识来自不同国家的同学，深度体验当地生活。</p></div>
+  </div>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">07</span></footer>
+</section>
+
+<!-- ============ 8 我们的优势 ============ -->
+<section class="page std adv">
+  <header class="ph"><div class="eyebrow">03 · Nuestras ventajas</div><h1>我们的优势</h1><div class="sub">从语言学习到海外落地，全程有人陪伴</div><div class="rule"><i></i><i></i></div></header>
+  <div class="item"><div class="n">01</div><div><h2>一对一专属服务</h2><p>专属顾问全程跟进，精准匹配需求；建立个性化学习档案，实时追踪进度、动态调整方案，让每一份努力都有明确方向。</p></div></div>
+  <div class="item"><div class="n">02</div><div><h2>专业助教全程护航</h2><p>配备专职助教团队，课后答疑、作业批改、知识点复盘全覆盖，及时解决学习卡点，筑牢知识根基，学习路上不孤单。</p></div></div>
+  <div class="item" style="border-bottom:0"><div class="n">03</div><div><h2>独立校区安心学习</h2><p>拥有专属独立校区，环境安静整洁、设施完善，隔绝外界干扰，打造沉浸式学习空间，让专注成为常态。</p></div></div>
+  <div class="band"><div class="es">Tu camino a España empieza aquí.</div><div class="zh">你的西班牙之路，从这里开始。</div>
+    <footer class="pf light" style="left:18mm;right:18mm"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">08</span></footer></div>
+</section>
+
+<!-- ============ 9 申请流程 ============ -->
+<section class="page std proc">
+  <header class="ph"><div class="eyebrow">04 · Proceso de solicitud</div><h1>留学申请流程</h1><div class="sub">以 9 月入学为例，实际以学校和专业公告为准</div><div class="rule"><i></i><i></i></div></header>
+  <h2>基本流程</h2>
+  <div class="steps4">
+    <div class="s"><span class="m">1—3 月</span><h3>前期规划</h3><p>确定专业和院校，评估学术背景，开始语言学习。</p></div>
+    <div class="s"><span class="m">4—5 月</span><h3>材料准备</h3><p>成绩单、推荐信、个人陈述（提供模板和修改指导），办理公证和海牙认证。</p></div>
+    <div class="s"><span class="m">5—7 月</span><h3>院校申请</h3><p>提交申请，跟进审核，接收录取通知书。</p></div>
+    <div class="s"><span class="m">7—8 月</span><h3>确认入学</h3><p>缴纳预注册费或学费，预订住宿。</p></div>
+  </div>
+  <h2>签证 <small>取得录取后立即启动</small></h2>
+  <div class="steps4 visa">
+    <div class="s"><div class="k">01</div><h3>准备签证材料</h3><p>护照、录取通知书、资金证明、医疗保险，以及无犯罪记录证明、体检证明等。</p></div>
+    <div class="s"><div class="k">02</div><h3>预约递交</h3><p>通过西班牙签证申请中心（BLS）预约，本人到场递交。</p></div>
+    <div class="s"><div class="k">03</div><h3>面签准备</h3><p>提供面签模拟培训，熟悉常见问题。</p></div>
+    <div class="s"><div class="k">04</div><h3>领取签证</h3><p>法定审理时限为 1 个月，暑期旺季建议尽早递交。</p></div>
+  </div>
+  <h2>出国流程 <small>签证获批后</small></h2>
+  <div class="go">
+    <div class="s"><div class="c">1</div><h3>预订机票</h3><p>选择合适航班</p></div>
+    <div class="s"><div class="c">2</div><h3>安排住宿</h3><p>学生公寓、寄宿家庭或合租</p></div>
+    <div class="s"><div class="c">3</div><h3>行前准备</h3><p>行李清单、手机卡办理</p></div>
+    <div class="s"><div class="c">4</div><h3>入境西班牙</h3><p>可选接机服务</p></div>
+    <div class="s"><div class="c">5</div><h3>入学注册</h3><p>协助办理居留卡、银行开户等</p></div>
+  </div>
+  <p class="note" style="margin-top:14mm;font-size:8.4pt">提示：热门专业名额有限，建议提前到入学前一年的冬季开始准备申请；签证最迟应在开学前 2 个月递交。</p>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">09</span></footer>
+</section>
+
+<!-- ============ 10 语言预科 ============ -->
+<section class="page std prep">
+  <header class="ph"><div class="eyebrow">04 · Curso preparatorio</div><h1>语言预科课程</h1><div class="sub">从零基础到 B2，衔接萨拉曼卡大学硕士课程</div><div class="rule"><i></i><i></i></div></header>
+  <div class="stage"><div class="lab"><b>语言基础阶段</b><span>6—8 个月<br>周末班 / 全日制</span></div>
+    <div class="card"><dl><dt>目标</dt><dd>零基础 → A2—B1 水平</dd>
+      <dt>内容</dt><dd>西语发音、基础语法、学术词汇，听说读写全面训练，搭配西班牙文化礼仪、萨大校园场景会话</dd>
+      <dt>形式</dt><dd>中教 + 外教，线上线下混合课程</dd>
+      <dt>资源</dt><dd>萨大原版西语教材、萨大语言教授线上讲座、DELE 官方样题与题型训练</dd></dl></div></div>
+  <div class="stage"><div class="lab"><b>语言衔接阶段</b><span>1—2 个月<br>沉浸式集训</span></div>
+    <div class="card"><dl><dt>目标</dt><dd>冲刺 B2 等级</dd>
+      <dt>内容</dt><dd>学术西语写作、课堂辩论，模拟萨大授课模式，强化 DELE / SIELE 应试技巧</dd>
+      <dt>形式</dt><dd>外教授课</dd>
+      <dt>资源</dt><dd>萨大合作语言学校、萨大图书馆资源、在读硕士一对一经验分享</dd></dl></div></div>
+  <div class="stage"><div class="lab"><b>专业学习阶段</b><span>入学前衔接</span></div>
+    <div class="card"><dl><dt>内容</dt><dd>专业术语精讲，与萨大对应专业课程内容衔接</dd></dl></div></div>
+  <div class="shots">
+    <div class="ph-img"><img src="assets/online2.jpg" alt=""></div>
+    <div class="ph-img"><img src="assets/online3.jpg" alt="" style="object-position:50% 70%"></div>
+    <div class="ph-img"><img src="assets/online6.jpg" alt="" style="object-position:50% 60%"></div>
+    <div class="ph-img"><img src="assets/online5.jpg" alt="" style="object-position:50% 40%"></div>
+  </div>
+  <p class="cap">学员线上辅导实录</p>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">10</span></footer>
+</section>
+
+<!-- ============ 11 本科 ============ -->
+<section class="page std apply">
+  <header class="ph"><div class="eyebrow">05 · Grado</div><h1>西班牙本科申请流程</h1><div class="sub">有高考成绩 / 无高考成绩两条路径</div><div class="rule"><i></i><i></i></div></header>
+  <div class="blk"><h2>一、有高考成绩的学生</h2>
+    <div class="st"><div class="n">1</div><div><h3>高考成绩换算</h3><p>持中国高中毕业证和高考成绩，可向西班牙国立远程教育大学 UNEDasiss 申请入学资格认证（Acreditación），高考成绩按本省当年满分换算为西班牙 10 分制入学成绩，无需另办高中学历认证。</p></div></div>
+    <div class="st"><div class="n">2</div><div><h3>准备基础材料</h3><p>高考成绩单、高中毕业证、高中三年成绩单等（包括但不限于），办理公证和海牙认证，并按要求提供西班牙语翻译。</p></div></div>
+    <div class="st"><div class="n">3</div><div><h3>可选：参加专业能力考试（PCE）</h3><p>想冲刺热门专业，可报考 UNEDasiss 组织的 PCE 科目考试（如申请理工科考数学），提高入学总分。</p></div></div>
+    <div class="st"><div class="n">4</div><div><h3>院校评估与正式申请</h3><p>各大学按入学分数和专业录取线综合评估（不同院校、专业门槛不同），确定目标院校专业后按要求提交申请。</p></div></div>
+  </div>
+  <div class="blk b2"><h2>二、无高考成绩的学生</h2>
+    <div class="st"><div class="n">1</div><div><h3>高中学历认证（Homologación）</h3><p>向西班牙教育部申请将高中毕业证认证为西班牙高中（Bachillerato）学历；高中毕业证、三年成绩单同样需公证、海牙认证和翻译。</p></div></div>
+    <div class="st"><div class="n">2</div><div><h3>参加 PCE 考试</h3><p>申请公立大学须参加 PCE 科目考试（通常考 1—2 门与目标专业相关的科目），成绩计入入学分数。</p></div></div>
+    <div class="st"><div class="n">3</div><div><h3>院校申请</h3><p>凭 UNEDasiss 认证的入学成绩申请目标院校和专业。</p></div></div>
+  </div>
+  <div class="box"><b>海牙认证说明：</b>中国 2023 年 11 月 7 日起加入《取消外国公文书认证要求的公约》。送往西班牙使用的公证书，只需在外交部或授权的地方外办办理附加证明书（Apostille），不再需要“外交部 + 西班牙使领馆”双认证。</div>
+  <p class="note src">依据：西班牙第 534/2024 号王室法令、EFD/550/2025 号部长令及 UNEDasiss 说明。具体要求以 UNEDasiss 和各大学当年公告为准。</p>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">11</span></footer>
+</section>
+
+<!-- ============ 12 硕士 ============ -->
+<section class="page std apply">
+  <header class="ph"><div class="eyebrow">05 · Máster</div><h1>西班牙硕士申请流程</h1><div class="sub">官方硕士（Máster Universitario）</div><div class="rule"><i></i><i></i></div></header>
+  <div class="blk"><h2>一、本升硕（本科毕业生）</h2>
+    <div class="st"><div class="n">1</div><div><h3>材料准备 + 公证认证</h3><p>本科毕业证、学位证、本科成绩单、语言证明（西语授课项目一般要求 B2 及以上，以专业要求为准）；学历材料需公证和海牙认证，并按要求提供西班牙语翻译。</p></div></div>
+    <div class="st"><div class="n">2</div><div><h3>专业匹配</h3><p>由专业老师根据本科背景和院系要求评估后确定；部分专业允许跨专业申请，以学校要求为准。</p></div></div>
+    <div class="st"><div class="n">3</div><div><h3>提交申请</h3><p>通过目标院校官网系统提交材料；部分热门专业会要求附加动机信、简历、推荐信，以学校官方要求为准。</p></div></div>
+    <div class="st"><div class="n">4</div><div><h3>录取 + 注册</h3><p>收到录取通知后，按院校要求缴纳预注册费或学费，完成注册。</p></div></div>
+  </div>
+  <div class="blk b2"><h2>二、专科（大专）学生</h2>
+    <p style="font-size:9.1pt;line-height:1.7;margin-bottom:3mm">西班牙官方硕士要求申请人具有本科（Grado）同等学历，三年制专科一般不能直接申请。可以考虑以下路径：</p>
+    <div class="st"><div class="n">1</div><div><h3>先取得本科学历</h3><p>申请西班牙本科，或在国内通过专升本等途径取得本科学历后，再申请官方硕士。</p></div></div>
+    <div class="st"><div class="n">2</div><div><h3>了解院校自主学位项目</h3><p>部分大学开设“终身教育硕士”（Máster de Formación Permanente，原称 Título Propio）。这类项目不属于官方学位，入学条件由各校自定，回国学历认证可能受限，报读前务必确认。</p></div></div>
+  </div>
+  <div class="box"><b>小贴士：</b>中国本科学历申请西班牙官方硕士，无需事先办理学历认证（homologación），由录取院校核查学历是否等同于西班牙本科水平（依据第 822/2021 号王室法令）。</div>
+  <table class="cmp">
+    <thead><tr><th></th><th>官方硕士<small>Máster Universitario</small></th><th>终身教育硕士<small>Máster de Formación Permanente</small></th></tr></thead>
+    <tbody>
+      <tr><td>学位性质</td><td>国家官方学位</td><td>大学自主颁发，非官方学位</td></tr>
+      <tr><td>入学要求</td><td>本科（Grado）或同等学历</td><td>由各校自行规定</td></tr>
+      <tr><td>能否继续读博</td><td>可以申请博士</td><td>一般不能直接申请</td></tr>
+      <tr><td>回国留服认证</td><td>可以申请</td><td>可能受限，以留服审核为准</td></tr>
+    </tbody>
+  </table>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">12</span></footer>
+</section>
+
+<!-- ============ 13 博士 ============ -->
+<section class="page std apply">
+  <header class="ph"><div class="eyebrow">05 · Doctorado</div><h1>西班牙博士申请流程</h1><div class="sub">联系导师 / 申请带资助的博士项目</div><div class="rule"><i></i><i></i></div></header>
+  <div class="blk"><h2>一、常规申请（联系导师）</h2>
+    <div class="st"><div class="n">1</div><div><h3>锁定导师 + 研究方向</h3><p>查看目标院校博士导师的研究领域，邮件发送个人简历、硕士论文摘要、拟研究计划，获得导师接收意向。</p></div></div>
+    <div class="st"><div class="n">2</div><div><h3>材料准备</h3><p>硕士毕业证、学位证，硕士成绩单，研究计划，推荐信 2—3 封；学历材料需公证和海牙认证。</p></div></div>
+    <div class="st"><div class="n">3</div><div><h3>学术委员会审核</h3><p>提交材料至院校，由博士项目学术委员会评估研究计划的可行性以及个人学术背景是否匹配。</p></div></div>
+    <div class="st"><div class="n">4</div><div><h3>录取 + 注册</h3><p>审核通过后完成博士注册，每年缴纳学业指导费（tutela académica），公立大学约 60—400 欧元/年。</p></div></div>
+  </div>
+  <div class="blk b2"><h2>二、带资助的博士项目</h2>
+    <div class="st"><div class="n">1</div><div><h3>关注项目招募</h3><p>西班牙高校和研究机构会公开发布博士项目或岗位（多由政府、院校资助），需匹配项目研究方向（如理工科、人文社科专项）。</p></div></div>
+    <div class="st"><div class="n">2</div><div><h3>提交项目申请材料</h3><p>除基础材料外，需针对项目主题修改研究计划。</p></div></div>
+    <div class="st"><div class="n">3</div><div><h3>项目选拔</h3><p>部分项目会组织笔试（专业知识）和面试（研究计划答辩）。</p></div></div>
+    <div class="st"><div class="n">4</div><div><h3>获得录取</h3><p>博士学制：全日制最长 4 年，非全日制最长 7 年，可申请延期（依据第 576/2023 号王室法令修订后的第 99/2011 号王室法令）。</p></div></div>
+  </div>
+  <div class="box"><b>申请条件：</b>一般须持有官方硕士学位，或累计取得不少于 300 个 ECTS 学分且其中至少 60 学分为硕士阶段（依据第 99/2011 号王室法令第 6 条）。国内硕士学历可直接申请，无需事先认证，由大学核查是否达到西班牙官方硕士水平。</div>
+  <div class="box"><b>在读期间：</b>居留许可覆盖博士学制，无需每年续签；博士生同样可在不影响学业的前提下每周兼职最多 30 小时。</div>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">13</span></footer>
+</section>
+
+<!-- ============ 14 签证 ============ -->
+<section class="page std visa">
+  <header class="ph"><div class="eyebrow">06 · Visado y residencia</div><h1>签证与居留注意事项</h1><div class="sub">2025 年 5 月新规后的要点</div><div class="rule"><i></i><i></i></div></header>
+  <div class="wrap">
+    <div class="tips">
+      <div class="card"><div class="n">1</div><div><h3>尽早启动</h3><p>建议开学前 3—6 个月开始准备，签证最迟应在开学前 2 个月递交；法定审理时限为 1 个月，暑期旺季预约紧张。</p></div></div>
+      <div class="card"><div class="n">2</div><div><h3>本人递交</h3><p>在西班牙签证申请中心（BLS）预约后本人到场递交，可能需要采集生物信息。资金证明标准为每月 600 欧元。</p></div></div>
+      <div class="card"><div class="n">3</div><div><h3>入境后办理居留卡</h3><p>学习超过 6 个月的，入境后 1 个月内须预约办理外国人身份卡（TIE）；首次入境建议提前告知学校或我们安排接机。</p></div></div>
+      <div class="card"><div class="n">4</div><div><h3>居留期限覆盖整个学制</h3><p>就读本科、硕士、博士的学生，居留许可覆盖整个官方学制，无需每年续签；语言课程最长 1 年，只能延期一次。</p></div></div>
+      <div class="card"><div class="n">5</div><div><h3>如需延期</h3><p>在到期前 2 个月内至到期后 3 个月内申请；延期规费 17.49 欧元，居留卡换卡费 19.30 欧元（2025 年标准）。</p></div></div>
+    </div>
+    <div class="side">
+      <div class="ph-img"><img src="assets/avila.jpg" alt="" style="object-position:62% 50%"></div>
+      <p class="cap">阿维拉古城墙（世界文化遗产）</p>
+      <div class="fact"><b>30 小时</b><span>本科、硕士、博士学生每周可合法兼职的上限</span></div>
+      <div class="fact"><b>600 €</b><span>签证要求的每月生活费标准（IPREM 的 100%，2026 年）</span></div>
+    </div>
+  </div>
+  <p class="note" style="margin-top:2mm">依据：第 1155/2024 号王室法令（2025 年 5 月 20 日施行）及西班牙政府公布的 2025 年规费标准。政策可能调整，递交前请以西班牙驻华使领馆和签证中心最新要求为准。</p>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">14</span></footer>
+</section>
+
+<!-- ============ 15 萨大篇章页 ============ -->
+<section class="page opener">
+  <div class="num-big">1218</div>
+  <div class="body">
+    <div class="eyebrow">07 · Universidad de Salamanca</div>
+    <h1>欧洲最古老的大学之一<br>萨拉曼卡大学硕士留学指导</h1>
+    <div class="lead">官方学位 · 学历可认证 · 西语殿堂沉浸式深造</div>
+    <div class="rule"></div>
+    <div class="facts">
+      <div><b>1218</b><span>创立年份</span></div>
+      <div><b>=560</b><span>QS 2027 世界排名</span></div>
+      <div><b>DELE</b><span>负责命题与阅卷</span></div>
+    </div>
+    <div class="lead" style="margin-top:20mm;font-size:12pt">—— 以西班牙萨拉曼卡大学为例</div>
+  </div>
+  <footer class="pf light"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">15</span></footer>
+</section>
+
+<!-- ============ 16 萨大简介 ============ -->
+<section class="page std usal">
+  <header class="ph"><div class="eyebrow">Universidad de Salamanca · Desde 1218</div><h1>萨拉曼卡大学</h1><div class="sub">西班牙现存最古老的大学</div><div class="rule"><i></i><i></i></div></header>
+  <div class="stats">
+    <div><b>1218</b><span>由莱昂国王阿方索九世创立</span></div>
+    <div><b>3 万余</b><span>在校学生</span></div>
+    <div><b>1988</b><span>萨拉曼卡古城列入世界遗产</span></div>
+    <div><b>2002</b><span>萨拉曼卡当选“欧洲文化之都”</span></div>
+  </div>
+  <div class="cols">
+    <div>
+      <div class="sec"><h2>学校简介</h2><p>萨拉曼卡大学（Universidad de Salamanca）创立于 1218 年，历经八个世纪，是西班牙现存最古老的大学，也是欧洲最古老的大学之一，常与博洛尼亚大学、牛津大学、巴黎大学并称。学校是科英布拉集团（Coimbra Group）创始成员，校区分布在萨拉曼卡、阿维拉、萨莫拉等地。</p></div>
+      <div class="sec"><h2>西语教学的权威</h2><p>萨拉曼卡大学负责西班牙语水平证书 DELE 的命题与阅卷（证书由塞万提斯学院以西班牙教育部名义颁发），也是 SIELE 考试的发起机构之一。DELE 现分 A1—C2 六个等级。大学为外国学生开设各级西班牙语课程，一年系统学习即可打下扎实的语言基础，为攻读专业课程做好准备。</p></div>
+      <div class="sec"><h2>学习生活</h2><p>萨拉曼卡被称作“智慧之城”，学术和文化氛围浓厚。古城 1988 年被联合国教科文组织列入《世界遗产名录》，2002 年当选“欧洲文化之都”，街巷间随处可见保存完好的历史建筑。城市规模适中，生活成本明显低于马德里、巴塞罗那。</p></div>
+      <div class="sec" style="margin-bottom:0"><h2>人文荟萃</h2><p>《卡斯蒂利亚语语法》作者内夫里哈（Antonio de Nebrija）曾在此求学和任教，诗人路易斯·德·莱昂修士（Fray Luis de León）在此执教，作家乌纳穆诺（Miguel de Unamuno）曾任校长。</p></div>
+    </div>
+    <div class="side">
+      <div class="ph-img"><img src="assets/sal_patio.jpg" alt=""></div>
+      <p class="cap">萨拉曼卡古城建筑</p>
+      <div class="quote">“智慧之城”<br>八百年的学术传统<span class="es">La ciudad del saber</span></div>
+    </div>
+  </div>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">16</span></footer>
+</section>
+
+<!-- ============ 17 萨大核心优势 ============ -->
+<section class="page std adv2">
+  <header class="ph"><div class="eyebrow">Universidad de Salamanca · Máster</div><h1>院校核心优势</h1><div class="sub">针对硕士阶段，直击留学痛点</div><div class="rule"><i></i><i></i></div></header>
+  <p class="lead">萨拉曼卡大学创立于 1218 年，是欧洲最古老的大学之一、科英布拉集团创始成员，所在的萨拉曼卡古城是世界文化遗产。针对硕士阶段，它的核心优势有四点：</p>
+  <div class="cols">
+    <div>
+      <div class="it"><div class="n">1</div><div><h3>学术权威</h3><p>负责西语官方考试 DELE 的命题与阅卷，也是 SIELE 考试的发起机构之一，对外西语教学历史悠久；人文社科（语言学、教育学、历史等）传统深厚，也开设能源、材料等理工科方向。</p></div></div>
+      <div class="it"><div class="n">2</div><div><h3>学历认可度高</h3><p>西班牙公立大学，列入中国教育部教育涉外监管信息网；官方学位回国可在教育部留学服务中心办理学历学位认证。（考公、落户等政策以各地规定为准。）</p></div></div>
+      <div class="it"><div class="n">3</div><div><h3>超高性价比</h3><p>卡斯蒂利亚-莱昂大区公立大学学费在西班牙处于较低水平（2025—26 学年官方硕士约 16—26 欧元/学分）；萨拉曼卡是中等城市，生活成本明显低于马德里、巴塞罗那。</p></div></div>
+      <div class="it"><div class="n">4</div><div><h3>就业前景广阔</h3><p>QS 2027 世界排名第 560 位（并列），学历受国际认可；“西班牙语 + 专业”的组合可面向 20 多个西语国家和地区的就业市场。</p></div></div>
+    </div>
+    <div class="side">
+      <div class="circ"><img src="assets/library.jpg" alt=""></div>
+      <p class="cap">萨拉曼卡大学古老图书馆</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="card"><div class="k">Idioma</div><h3>DELE 与 SIELE</h3>DELE 证书长期有效，分 <span style="white-space:nowrap">A1—C2</span> 六级；SIELE 为机考，证书有效期 5 年。两者都是西班牙大学常用的西语水平证明。</div>
+    <div class="card"><div class="k">Ciudad</div><h3>宜居的大学城</h3>萨拉曼卡市人口约 14 万，学生比例高，古城步行可达，生活氛围适合安心学习。</div>
+    <div class="card"><div class="k">Transporte</div><h3>交通便利</h3>距首都马德里约 200 公里，乘火车最快约 1 个半小时，周末出行方便。</div>
+  </div>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">17</span></footer>
+</section>
+
+<!-- ============ 18 其他合作院校 ============ -->
+<section class="page others">
+  <div class="photo"><img src="assets/peniscola.jpg" alt=""><span class="lab">西班牙地中海海岸</span></div>
+  <div class="lower">
+    <div class="eyebrow">08 · Otras universidades</div>
+    <h1>其他合作院校</h1>
+    <div class="regions">
+      <div>
+        <div class="reg"><div class="rn">马德里大区</div>
+          <div class="u">马德里康普顿斯大学<span>QS =199</span></div>
+          <div class="u">马德里自治大学<span>QS 226</span></div>
+          <div class="u">马德里卡洛斯三世大学<span>QS =314</span></div>
+          <div class="u">马德里理工大学<span>QS =364</span></div>
+          <div class="u">阿尔卡拉大学<span>QS 731–740</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="reg"><div class="rn">加泰罗尼亚大区</div>
+          <div class="u">巴塞罗那大学<span>QS =165</span></div></div>
+        <div class="reg"><div class="rn">安达卢西亚大区</div>
+          <div class="u">格拉纳达大学<span>QS =447</span></div>
+          <div class="u">塞维利亚大学<span>QS =485</span></div></div>
+      </div>
+    </div>
+    <p class="note">排名为 QS World University Rankings 2027，“=”表示并列。以上均为公立大学。</p>
+  </div>
+  <footer class="pf light"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">18</span></footer>
+</section>
+
+<!-- ============ 19 康普顿斯 / 马自治 ============ -->
+<section class="page std">
+  <div class="uni">
+    <div class="top"><h2>马德里康普顿斯大学</h2><span class="es">Universidad Complutense de Madrid</span></div>
+    <div class="tags"><span class="tag">马德里</span><span class="tag">公立</span><span class="tag">1499 年（溯源至 1293 年）</span><span class="tag red">QS 2027：199</span><span class="tag gold">在校生约 6.4 万</span></div>
+    <div class="body"><div class="ph-img"><img src="assets/ucm.jpg" alt=""></div>
+      <div><p>西班牙历史最悠久、规模最大的大学之一，1836 年由阿尔卡拉迁至马德里，主校区位于马德里“大学城”（Ciudad Universitaria），交通便利、文化资源丰富。</p>
+        <h4>亮点</h4><ul><li>学科齐全，人文、法学、医学、新闻传播、教育等专业历史悠久</li><li>校友和教师中有 7 位诺贝尔奖得主</li><li>位于首都马德里，实习和就业机会多</li></ul></div></div>
+  </div>
+  <div class="uni">
+    <div class="top"><h2>马德里自治大学</h2><span class="es">Universidad Autónoma de Madrid</span></div>
+    <div class="tags"><span class="tag">马德里</span><span class="tag">公立</span><span class="tag">1968 年</span><span class="tag red">QS 2027：226</span><span class="tag gold">在校生 3 万余</span></div>
+    <div class="body"><div class="ph-img"><img src="assets/uam.jpg" alt=""></div>
+      <div><p>简称“马自治”（UAM），主校区坎托布兰科（Cantoblanco）位于马德里北郊，校园开阔，与西班牙国家研究委员会（CSIC）联合打造“UAM + CSIC 国际卓越校园”。</p>
+        <h4>亮点</h4><ul><li>法学、经济、理科、医学等学科实力突出</li><li>科研资源丰富，校园内设有多家研究机构</li><li>费利佩六世国王曾在该校法学院学习</li></ul></div></div>
+  </div>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">19</span></footer>
+</section>
+
+<!-- ============ 20 马理工 / 卡三 ============ -->
+<section class="page std">
+  <div class="uni">
+    <div class="top"><h2>马德里理工大学</h2><span class="es">Universidad Politécnica de Madrid</span></div>
+    <div class="tags"><span class="tag">马德里</span><span class="tag">公立</span><span class="tag">1971 年组建（下属工程学院可追溯至 18 世纪）</span><span class="tag red">QS 2027：=364</span><span class="tag gold">在校生约 4.2 万</span></div>
+    <div class="body"><div class="ph-img"><img src="assets/upm.jpg" alt=""></div>
+      <div><p>西班牙规模最大的理工科大学之一，由多所历史悠久的工程与建筑学院合并而成，工程教育传统深厚。</p>
+        <h4>亮点</h4><ul><li>建筑、土木、航空航天、电信、计算机等工程专业享有盛誉</li><li>与企业合作紧密，工程类毕业生就业面广</li><li>适合理工科背景、希望深造工程专业的学生</li></ul></div></div>
+  </div>
+  <div class="uni">
+    <div class="top"><h2>马德里卡洛斯三世大学</h2><span class="es">Universidad Carlos III de Madrid</span></div>
+    <div class="tags"><span class="tag">马德里</span><span class="tag">公立</span><span class="tag">1989 年</span><span class="tag red">QS 2027：=314</span><span class="tag gold">在校生约 2.3 万</span></div>
+    <div class="body"><div class="ph-img"><img src="assets/uc3m.jpg" alt=""></div>
+      <div><p>年轻而发展迅速的公立大学，校区位于马德里南部的赫塔费（Getafe）、莱加内斯（Leganés）等地，以小班教学和国际化著称。</p>
+        <h4>亮点</h4><ul><li>经济、法学、商科、工程等学科实力突出</li><li>开设大量英语授课和双语项目</li><li>重视实践与就业，国际交流项目丰富</li></ul></div></div>
+  </div>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">20</span></footer>
+</section>
+
+<!-- ============ 21 阿尔卡拉 / 巴塞罗那 ============ -->
+<section class="page std">
+  <div class="uni">
+    <div class="top"><h2>阿尔卡拉大学</h2><span class="es">Universidad de Alcalá</span></div>
+    <div class="tags"><span class="tag">马德里大区 · 阿尔卡拉-德埃纳雷斯</span><span class="tag">公立</span><span class="tag">1293 年 / 1499 年</span><span class="tag red">QS 2027：731–740</span><span class="tag gold">在校生 2.9 万余</span></div>
+    <div class="body"><div class="ph-img"><img src="assets/uah.jpg" alt=""></div>
+      <div><p>1293 年卡斯蒂利亚国王桑乔四世批准在此设立学堂，1499 年西斯内罗斯枢机主教创立大学，是文艺复兴时期西班牙的学术重镇。所在城市阿尔卡拉-德埃纳雷斯是《堂吉诃德》作者塞万提斯的故乡。</p>
+        <h4>亮点</h4><ul><li>大学及历史城区 1998 年列入《世界遗产名录》</li><li>西班牙语文学最高奖“塞万提斯奖”每年 4 月 23 日在其礼堂颁发</li><li>距马德里市中心约 30 公里，生活成本较低</li></ul></div></div>
+  </div>
+  <div class="uni">
+    <div class="top"><h2>巴塞罗那大学</h2><span class="es">Universitat de Barcelona</span></div>
+    <div class="tags"><span class="tag">巴塞罗那</span><span class="tag">公立</span><span class="tag">1450 年</span><span class="tag red">QS 2027：=165</span><span class="tag gold">本科生约 4.1 万 · 硕士生约 5,900</span></div>
+    <div class="body"><div class="ph-img"><img src="assets/ub.jpg" alt="" style="object-position:50% 40%"></div>
+      <div><p>创立于 1450 年，是加泰罗尼亚地区规模最大的公立大学，也是西班牙在 QS 排名中位居前列的大学，校区分布在巴塞罗那市内多处。</p>
+        <h4>亮点</h4><ul><li>西班牙唯一加入欧洲研究型大学联盟（LERU）的大学</li><li>科英布拉集团成员，医学、生命科学、经济、心理学等学科实力强</li><li>地中海城市，国际化程度高</li></ul></div></div>
+  </div>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">21</span></footer>
+</section>
+
+<!-- ============ 22 格拉纳达 / 塞维利亚 ============ -->
+<section class="page std">
+  <div class="uni">
+    <div class="top"><h2>格拉纳达大学</h2><span class="es">Universidad de Granada</span></div>
+    <div class="tags"><span class="tag">安达卢西亚 · 格拉纳达</span><span class="tag">公立</span><span class="tag">1531 年</span><span class="tag red">QS 2027：=447</span><span class="tag gold">在校生近 6 万</span></div>
+    <div class="body"><div class="ph-img"><img src="assets/ugr.jpg" alt=""></div>
+      <div><p>由查理五世倡议设立，1531 年经教皇诏书确认，是西班牙历史最悠久的大学之一。格拉纳达是一座名副其实的“大学城”，阿尔罕布拉宫就在城中。</p>
+        <h4>亮点</h4><ul><li>科英布拉集团（Coimbra Group）成员</li><li>翻译、语言文学等人文学科传统深厚</li><li>接收国际交换生人数位居欧洲前列，国际氛围浓厚</li></ul></div></div>
+  </div>
+  <div class="uni">
+    <div class="top"><h2>塞维利亚大学</h2><span class="es">Universidad de Sevilla</span></div>
+    <div class="tags"><span class="tag">安达卢西亚 · 塞维利亚</span><span class="tag">公立</span><span class="tag">1505 年</span><span class="tag red">QS 2027：=485</span><span class="tag gold">在校生 7 万余</span></div>
+    <div class="body"><div class="ph-img"><img src="assets/us.jpg" alt=""></div>
+      <div><p>西班牙南部历史最悠久、规模最大的大学之一，主楼是 18 世纪建成的原皇家烟草工厂（Real Fábrica de Tabacos）。塞维利亚是安达卢西亚首府、西班牙第四大城市。</p>
+        <h4>亮点</h4><ul><li>学科门类齐全，涵盖理、工、医、文、法、经管等</li><li>城市拥有大教堂、王宫、西班牙广场等名胜，文化底蕴深厚</li><li>气候温暖，生活节奏舒适</li></ul></div></div>
+  </div>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">22</span></footer>
+</section>
+
+<!-- ============ 23 录取通知书 ============ -->
+<section class="page std letters">
+  <header class="ph"><div class="eyebrow">09 · Éxitos destacados</div><h1>录取通知书展示</h1><div class="sub">往届学员获得的西班牙高校录取</div><div class="rule"><i></i><i></i></div></header>
+  <div class="g">
+    <div><div class="doc"><img src="assets/letter_uab.jpg" alt=""></div><p class="cap"><b>巴塞罗那自治大学</b>欧洲一体化硕士 · 2019/20</p></div>
+    <div><div class="doc"><img src="assets/letter_ucm.jpg" alt=""></div><p class="cap"><b>马德里康普顿斯大学</b>教育研究硕士 · 2022/23</p></div>
+    <div><div class="doc"><img src="assets/letter_usc.jpg" alt=""></div><p class="cap"><b>圣地亚哥-德孔波斯特拉大学</b>教育研究、文化多样性与社区发展硕士 · 2019/20</p></div>
+    <div><div class="doc"><img src="assets/letter_usc2.jpg" alt=""></div><p class="cap"><b>圣地亚哥-德孔波斯特拉大学</b>项目管理硕士注册单 · 2022/23</p></div>
+    <div><div class="doc"><img src="assets/letter_tecno.jpg" alt=""></div><p class="cap"><b>庞培法布拉大学附属 TecnoCampus 学院</b>创业与创新硕士 · 2019/20</p></div>
+    <div><div class="doc" style="height:82mm;display:flex;align-items:center;background:#F4F4F4"><img src="assets/letter_uah.jpg" alt="" style="height:auto;object-fit:contain"></div><p class="cap"><b>阿尔卡拉大学</b>多样性关怀与教育支持硕士 · 2022/23</p></div>
+  </div>
+  <p class="note" style="margin-top:4mm">学员个人信息已作遮挡处理。</p>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">23</span></footer>
+</section>
+
+<!-- ============ 24 留服认证 ============ -->
+<section class="page std certs">
+  <header class="ph"><div class="eyebrow">09 · Éxitos destacados</div><h1>留服学历认证展示</h1><div class="sub">教育部留学服务中心《国外学历学位认证书》</div><div class="rule"><i></i><i></i></div></header>
+  <div class="g">
+    <div><div class="doc"><img src="assets/cert1.jpg" alt=""></div><p class="cap"><b>马德里自治大学</b>学士学位 · 经济学</p></div>
+    <div><div class="doc"><img src="assets/cert2.jpg" alt=""></div><p class="cap"><b>西班牙公立大学</b>博士学位 · 西班牙语（语言学、文学与传播）</p></div>
+    <div><div class="doc"><img src="assets/cert3.jpg" alt=""></div><p class="cap"><b>马德里康普顿斯大学</b>博士学位 · 新闻学</p></div>
+  </div>
+  <div class="explain">
+    <div class="card"><div class="n">1</div><p><b>什么是留服认证？</b>教育部留学服务中心对国（境）外学历学位出具的认证书，是回国求职、升学等场合证明海外学历的常用材料。</p></div>
+    <div class="card"><div class="n">2</div><p><b>哪些学位可以认证？</b>西班牙官方学位（Grado、Máster Universitario、Doctorado）均可申请；院校自主颁发的非官方学位能否认证，以留服审核结果为准。</p></div>
+    <div class="card"><div class="n">3</div><p><b>怎么申请？</b>毕业后通过留服中心官网在线提交，一般需要学位证书、护照及留学期间出入境记录等材料，具体以留服官网要求为准。</p></div>
+  </div>
+  <p class="note">学员个人信息已作遮挡处理。</p>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">24</span></footer>
+</section>
+
+<!-- ============ 25 费用 ============ -->
+<section class="page std fees">
+  <header class="ph"><div class="eyebrow">10 · Costes orientativos</div><h1>留学费用明细</h1><div class="sub">服务费用及第一年部分费用参考</div><div class="rule"><i></i><i></i></div></header>
+  <table class="fee">
+    <thead><tr><th>费用项目</th><th>具体说明</th><th class="a">金额（人民币）</th></tr></thead>
+    <tbody>
+      <tr><td class="n">签证西班牙语学习</td><td class="d">一对一线上课程（中教 + 外教结合），含签证课程</td><td class="a">18,000 元</td></tr>
+      <tr><td class="n">签证辅导</td><td class="d">签证申请辅导，不含第三方翻译、公证、海牙认证费用</td><td class="a">1,000 元</td></tr>
+      <tr><td class="n">出国服务</td><td class="d">接机；居留卡办理（预约、材料准备、递交、按手印）；住址登记证明办理；1 次租房合同审核；手机卡办理；银行开户及激活；第一个月官方涉外沟通</td><td class="a">12,000 元</td></tr>
+      <tr><td class="n">海外一年语言学习</td><td class="d">含西班牙语言学校申请、注册费用</td><td class="a">60,000 元</td></tr>
+      <tr><td class="n">学校专业评估</td><td class="d">院校及专业适配评估服务</td><td class="a">12,000 元</td></tr>
+      <tr><td class="n">本科申请材料</td><td class="d">本科申请相关材料筹备、提交服务</td><td class="a">6,000 元</td></tr>
+      <tr><td class="n">境外保险</td><td class="d">一年期保险（可用于签证、居留）</td><td class="a">6,000 元</td></tr>
+      <tr><td class="n">寄宿家庭</td><td class="d">30 天住宿，含洗衣、三餐、水电网络（45 欧元/天 × 30 天 × 汇率 8.5）</td><td class="a">11,475 元</td></tr>
+      <tr class="tot"><td>合计</td><td></td><td class="a">126,475 元</td></tr>
+    </tbody>
+  </table>
+  <p class="note">说明：汇率按 1 欧元 ≈ 8.5 元人民币估算；签证规费、公证 / 海牙认证 / 翻译等第三方费用及大学学费另计。实际费用以签约内容和学校、政府最新公布为准。</p>
+  <div class="mk">
+    <div class="ph-img"><img src="assets/market1.jpg" alt=""></div>
+    <div class="ph-img"><img src="assets/market2.jpg" alt=""></div>
+    <div class="ph-img"><img src="assets/market3.jpg" alt=""></div>
+    <div class="ph-img"><img src="assets/market4.jpg" alt=""></div>
+  </div>
+  <p class="cap">西班牙超市实拍：日常食品价格亲民</p>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">25</span></footer>
+</section>
+
+<!-- ============ 26 温馨提示 ============ -->
+<section class="page std tips2">
+  <header class="ph"><div class="eyebrow">11 · Consejos prácticos</div><h1>西班牙留学温馨小提示</h1><div class="sub">出发之前，先了解这些</div><div class="rule"><i></i><i></i></div></header>
+  <div class="it"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
+    <div><h2>打工</h2><p>就读本科、硕士、博士的学生可合法兼职，每周最多 30 小时，课余工作既能补贴日常开销，也能快速锻炼西语能力、积累实践经验。语言课程学生不自动享有工作权利。</p></div></div>
+  <div class="it"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+    <div><h2>活动</h2><p>各大城市都有免费的语言交换活动，可随时参与；关注市政厅公告，还有丰富的免费展览、市集等文化活动。具体时间以所在城市发布的信息为准。</p></div></div>
+  <div class="it"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div>
+    <div><h2>财物</h2><p>大城市部分 ATM 支持银联卡取现，日常备足小额现金更方便；护照、居留卡等重要证件务必留存电子档和复印件。</p></div></div>
+  <div class="it" style="border-bottom:0"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div>
+    <div><h2>沟通</h2><p>课堂以小组作业为主，高效协作是关键。常用西语：<span class="es-q">“Vamos a dividir las tareas.”</span>（我们分工吧。）</p></div></div>
+  <div class="phr card">
+    <h3>开口就能用的西语小句</h3>
+    <table>
+      <tr><td class="e">¿Me puedes ayudar, por favor?</td><td>可以帮我一下吗？</td></tr>
+      <tr><td class="e">¿Puedes repetirlo más despacio?</td><td>能再说慢一点吗？</td></tr>
+      <tr><td class="e">Tengo una cita en Extranjería.</td><td>我在外国人管理办公室有预约。</td></tr>
+      <tr><td class="e">¿Cuándo es la fecha de entrega?</td><td>作业什么时候交？</td></tr>
+    </table>
+  </div>
+  <footer class="pf"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">26</span></footer>
+</section>
+
+<!-- ============ 27 封底 ============ -->
+<section class="page back">
+  <div class="poem">从伊比利亚的阳光海岸，到萨拉曼卡的古老街巷，<br>这场跨越山海的留学之旅，<br>是语言的蜕变，更是视野的重启。<br>我们在这里，等你把课本里的西语，<br>变成生活里的烟火气。</div>
+  <div class="stripe"></div>
+  <div class="hello"><div class="zh">期待与你在西班牙相遇！</div><div class="es">¡Nos vemos en España!</div></div>
+  <div class="qr"><img src="assets/qr.png" alt="微信二维码"><div>扫码获取更多资讯</div></div>
+  <div class="credit">图片：机构提供及原项目书素材。政策、排名与费用信息更新至 2026 年 12 月，以官方最新公布为准。</div>
+</section>
+
+</body>
+</html>
