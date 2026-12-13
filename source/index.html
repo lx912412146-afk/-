@@ -145,7 +145,10 @@ table.cmp td:first-child{font-weight:600;color:var(--navy);width:30mm}
 /* p18 other unis opener */
 .others .photo{position:absolute;left:0;top:0;width:210mm;height:126mm}
 .others .photo img{width:100%;height:100%;object-fit:cover;display:block}
-.others .photo .lab{position:absolute;left:18mm;bottom:3.5mm;font-size:7.2pt;color:#fff;text-shadow:0 0 1.5mm rgba(0,0,0,.8),0 0 .5mm rgba(0,0,0,.8);letter-spacing:.08em}
+.opener.ph-top .photo{position:absolute;left:0;top:0;width:210mm;height:126mm}
+.opener.ph-top .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.opener.ph-top .body{top:140mm}
+.opener .photo .lab,.others .photo .lab{position:absolute;left:18mm;bottom:3.5mm;font-size:7.2pt;color:#fff;text-shadow:0 0 1.5mm rgba(0,0,0,.8),0 0 .5mm rgba(0,0,0,.8);letter-spacing:.08em}
 .others .lower{position:absolute;left:0;top:126mm;width:210mm;height:171mm;background:var(--navy);color:#fff;padding:12mm 18mm 0}
 .others .lower .eyebrow{font-family:Baskerville,Georgia,serif;letter-spacing:.3em;font-size:9pt;color:var(--gold);text-transform:uppercase}
 .others .lower h1{font-family:"Songti SC";font-weight:700;font-size:28pt;letter-spacing:.1em;margin:3mm 0 9mm;line-height:1.3}
@@ -235,7 +238,7 @@ table.fee tr.tot td{background:#FBF0E3;font-weight:700;color:var(--red);font-siz
     <div class="tagline">开启精彩留学之旅<br>斩获高含金量本硕博学位</div>
     <div class="keys"><span>费用适中</span><span>学制高效</span><span>学历国际认可</span></div>
   </div>
-  <div class="foot"><span>封面：萨拉曼卡罗马桥与大教堂</span><span class="es">Salamanca · España</span></div>
+  <div class="foot"><span>封面：萨拉曼卡罗马桥与大教堂夜景</span><span class="es">Salamanca · España</span></div>
 </section>
 
 <!-- ============ 2 目录 ============ -->
@@ -518,8 +521,8 @@ table.fee tr.tot td{background:#FBF0E3;font-weight:700;color:var(--red);font-siz
 </section>
 
 <!-- ============ 15 萨大篇章页 ============ -->
-<section class="page opener">
-  <div class="num-big">1218</div>
+<section class="page opener ph-top">
+  <div class="photo"><img src="assets/sal_plaza.jpg" alt=""><span class="lab">萨拉曼卡主广场（Plaza Mayor）</span></div>
   <div class="body">
     <div class="eyebrow">07 · Universidad de Salamanca</div>
     <h1>欧洲最古老的大学之一<br>萨拉曼卡大学硕士留学指导</h1>
@@ -530,7 +533,7 @@ table.fee tr.tot td{background:#FBF0E3;font-weight:700;color:var(--red);font-siz
       <div><b>=560</b><span>QS 2027 世界排名</span></div>
       <div><b>DELE</b><span>负责命题与阅卷</span></div>
     </div>
-    <div class="lead" style="margin-top:20mm;font-size:12pt">—— 以西班牙萨拉曼卡大学为例</div>
+    <div class="lead" style="margin-top:11mm;font-size:12pt">—— 以西班牙萨拉曼卡大学为例</div>
   </div>
   <footer class="pf light"><span>西班牙留学指南 · Guía para estudiar en España</span><span class="pn">15</span></footer>
 </section>
@@ -552,8 +555,8 @@ table.fee tr.tot td{background:#FBF0E3;font-weight:700;color:var(--red);font-siz
       <div class="sec" style="margin-bottom:0"><h2>人文荟萃</h2><p>《卡斯蒂利亚语语法》作者内夫里哈（Antonio de Nebrija）曾在此求学和任教，诗人路易斯·德·莱昂修士（Fray Luis de León）在此执教，作家乌纳穆诺（Miguel de Unamuno）曾任校长。</p></div>
     </div>
     <div class="side">
-      <div class="ph-img"><img src="assets/sal_patio.jpg" alt=""></div>
-      <p class="cap">萨拉曼卡古城建筑</p>
+      <div class="ph-img"><img src="assets/sal_facade.jpg" alt=""></div>
+      <p class="cap">萨拉曼卡大学主楼（Escuelas Mayores）银匠式立面</p>
       <div class="quote">“智慧之城”<br>八百年的学术传统<span class="es">La ciudad del saber</span></div>
     </div>
   </div>
@@ -586,7 +589,7 @@ table.fee tr.tot td{background:#FBF0E3;font-weight:700;color:var(--red);font-siz
 
 <!-- ============ 18 其他合作院校 ============ -->
 <section class="page others">
-  <div class="photo"><img src="assets/peniscola.jpg" alt=""><span class="lab">西班牙地中海海岸</span></div>
+  <div class="photo"><img src="assets/sevilla.jpg" alt=""><span class="lab">塞维利亚 · 西班牙广场（Plaza de España）</span></div>
   <div class="lower">
     <div class="eyebrow">08 · Otras universidades</div>
     <h1>其他合作院校</h1>
@@ -778,7 +781,7 @@ table.fee tr.tot td{background:#FBF0E3;font-weight:700;color:var(--red);font-siz
   <div class="stripe"></div>
   <div class="hello"><div class="zh">期待与你在西班牙相遇！</div><div class="es">¡Nos vemos en España!</div></div>
   <div class="qr"><img src="assets/qr.png" alt="微信二维码"><div>扫码获取更多资讯</div></div>
-  <div class="credit">图片：机构提供及原项目书素材。政策、排名与费用信息更新至 2026 年 12 月，以官方最新公布为准。</div>
+  <div class="credit">图片署名（均来自 Wikimedia Commons，已裁切）：封面<span style="white-space:nowrap">“Salamanca, Puente Romano”</span>，摄影 liakada-web，<span style="white-space:nowrap">CC BY 2.0</span>；第 15 页<span style="white-space:nowrap">“Salamanca Capital - 131”</span>，摄影 Luis Rogelio HM，<span style="white-space:nowrap">CC BY-SA 2.0</span>；第 16 页<span style="white-space:nowrap">“Portugal e Espanha DSC04626”</span>，摄影 Bernardo Baggio，<span style="white-space:nowrap">CC BY 2.0</span>；第 18 页<span style="white-space:nowrap">“Plaza de España (Sevilla) - 01”</span>，摄影 Carlos Delgado，<span style="white-space:nowrap">CC BY-SA 4.0</span>。许可协议见 <span style="white-space:nowrap">creativecommons.org/licenses/by/2.0</span>、<span style="white-space:nowrap">/by-sa/2.0</span>、<span style="white-space:nowrap">/by-sa/4.0</span>。其余图片为机构提供及原项目书素材。<br>政策、排名与费用信息更新至 2026 年 12 月，以官方最新公布为准。</div>
 </section>
 
 </body>
