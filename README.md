@@ -1,4 +1,11 @@
-# 西班牙留学项目书（精修版）
+# 西班牙留学资料
+
+| 内容 | 位置 |
+|---|---|
+| 西班牙留学项目书（精修版） | 本页下方，文件在仓库根目录 |
+| 2027 西班牙暑期游学白皮书 | [`2027暑期游学白皮书/`](2027暑期游学白皮书/) |
+
+## 西班牙留学项目书（精修版）
 
 《西班牙留学项目书》的精修版：重新排版、重新裁切照片、按 2026 年 12 月的官方资料更正内容。
 
@@ -11,7 +18,7 @@
 | `tools/prepare_assets.py` | 从原版 PDF 抽出的图片和 4 张 Commons 原图生成 `source/assets/`（裁切、打码） |
 | `tools/render.py` | 用 Chromium 把 HTML 导出 PDF，并检查有没有文字溢出、压到页脚 |
 
-## 重新生成 PDF
+### 重新生成 PDF
 
 ```bash
 pip install playwright pillow
@@ -23,7 +30,7 @@ python tools/render.py source/index.html out.pdf
 
 字体用的是 macOS 自带的宋体（Songti SC）、苹方（PingFang SC）和 Baskerville。在其他系统上导出会换成替代字体，版面可能变化，请在 Mac 上导出。
 
-## 图片署名
+### 图片署名
 
 以下 4 张来自 Wikimedia Commons，已按版面裁切：
 
@@ -36,7 +43,7 @@ python tools/render.py source/index.html out.pdf
 
 `sal_plaza.jpg` 和 `sevilla.jpg` 是 CC BY-SA 原图的裁切版，按同一协议（CC BY-SA 2.0 / 4.0）提供。PDF 封底印有同样的署名。
 
-## 说明
+### 说明
 
 - 原版 PDF 里有一位学员的完整姓名，没有上传到这个公开仓库。
 - 政策、排名、收费信息核对到 2026 年 12 月。递交申请前，请以西班牙政府、各大学和签证中心最新公布为准。

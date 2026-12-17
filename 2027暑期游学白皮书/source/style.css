@@ -1,0 +1,87 @@
+:root{
+  --navy:#14284B; --navy2:#0C1A33; --red:#B3262E; --gold:#C49A2C; --gold-d:#8E6E17;
+  --cream:#FBF7F0; --paper:#FFFFFF; --ink:#1F2633; --mute:#5E6675; --line:#E3D9C6; --tint:#F2EADB; --navy-t:#E8EDF5;
+}
+@page{size:210mm 297mm;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"PingFang SC","Hiragino Sans GB",sans-serif;color:var(--ink);font-size:9.6pt;line-height:1.72;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;text-align:justify}
+p{margin:0}
+.es{font-family:Baskerville,"Baskerville Old Face",Georgia,serif}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page;background:var(--cream)}
+.page:last-child{break-after:auto}
+.std{padding:19mm 18mm 18mm}
+/* page header */
+.ph{margin-bottom:7mm}
+.ph .eyebrow{font-family:Baskerville,Georgia,serif;font-size:8.4pt;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-d)}
+.ph h1{font-family:"Songti SC",serif;font-weight:700;font-size:23pt;color:var(--navy);margin:1.6mm 0 0;line-height:1.25;letter-spacing:.05em}
+.ph .sub{font-family:"Songti SC",serif;font-size:11.5pt;color:var(--red);margin-top:1.4mm;letter-spacing:.04em}
+.ph .rule{display:flex;gap:1mm;margin-top:4mm}
+.ph .rule i{display:block;height:.9mm;background:var(--red);width:16mm}
+.ph .rule i+i{background:var(--gold);width:6mm}
+/* footer */
+.pf{position:absolute;left:18mm;right:18mm;bottom:9mm;display:flex;justify-content:space-between;align-items:flex-end;
+  font-size:7.3pt;color:var(--mute);border-top:.25mm solid var(--line);padding-top:1.8mm;letter-spacing:.06em}
+.pf .pn{font-family:Baskerville,Georgia,serif;font-size:10pt;color:var(--navy);letter-spacing:0}
+.pf.light{border-top-color:rgba(255,255,255,.25);color:rgba(255,255,255,.7)}
+.pf.light .pn{color:#fff}
+/* generic */
+h2{font-family:"Songti SC",serif;font-weight:700;font-size:13pt;color:var(--navy);margin:0 0 2mm;letter-spacing:.03em;line-height:1.35}
+h3{font-family:"PingFang SC",sans-serif;font-weight:600;font-size:10.2pt;color:var(--navy);margin:0 0 1mm;line-height:1.45}
+.img{display:block;width:100%;height:100%;object-fit:cover;border-radius:1.2mm}
+.ph-img{overflow:hidden;border-radius:1.2mm;background:#ddd}
+.ph-img img{display:block;width:100%;height:100%;object-fit:cover}
+.cap{font-size:7.6pt;color:var(--mute);margin-top:1.5mm;text-align:center;letter-spacing:.04em}
+.note{font-size:7.6pt;color:var(--mute);line-height:1.6}
+.card{background:var(--paper);border-radius:1.6mm;padding:4.2mm 4.6mm;box-shadow:0 .3mm 1.2mm rgba(20,40,75,.08)}
+.tag{display:inline-block;font-size:7.4pt;line-height:1;padding:1.2mm 2mm;border-radius:5mm;background:var(--navy-t);color:var(--navy);margin:0 1.2mm 1.2mm 0;white-space:nowrap}
+.tag.red{background:#F6E3E1;color:var(--red)}
+.tag.gold{background:#F4EBD4;color:var(--gold-d)}
+b,strong{font-weight:600;color:var(--navy)}
+.hl{color:var(--red);font-weight:600}
+.num{font-family:Baskerville,Georgia,serif;color:var(--red)}
+
+/* ---------- cover ---------- */
+.cover{background:var(--navy)}
+.cover .photo{position:absolute;left:0;top:0;width:210mm;height:131mm}
+.cover .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.cover .stripe{position:absolute;left:0;top:131mm;width:210mm;height:2.4mm;
+  background:linear-gradient(var(--red) 0 33%,var(--gold) 33% 67%,var(--red) 67% 100%)}
+.cover .body{position:absolute;left:22mm;right:22mm;top:150mm;color:#fff}
+.cover .eyebrow{font-family:Baskerville,Georgia,serif;font-size:10pt;letter-spacing:.32em;color:var(--gold);text-transform:uppercase}
+.cover h1{font-family:"Songti SC",serif;font-weight:700;font-size:44pt;letter-spacing:.16em;margin:5mm 0 0;line-height:1.15}
+.cover .tagline{font-family:"Songti SC",serif;font-size:14pt;letter-spacing:.1em;margin-top:7mm;color:#F1E6CC;line-height:1.7}
+.cover .keys{display:flex;gap:0;margin-top:14mm;font-size:11pt;letter-spacing:.2em}
+.cover .keys span{padding:0 6mm;border-left:.35mm solid var(--gold)}
+.cover .keys span:first-child{padding-left:0;border-left:0}
+.cover .foot{position:absolute;left:22mm;right:22mm;bottom:14mm;display:flex;justify-content:space-between;font-size:8pt;color:rgba(255,255,255,.65);letter-spacing:.12em}
+.cover .foot .es{font-style:italic;letter-spacing:.06em;font-size:9.5pt}
+
+/* ---------- contents ---------- */
+.toc{display:flex}
+.toc .side{width:66mm;height:297mm;background:var(--navy);color:#fff;padding:24mm 0 0 16mm;position:relative}
+.toc .side .big{font-family:"Songti SC",serif;font-weight:700;font-size:46pt;line-height:1.25;letter-spacing:.1em}
+.toc .side .es{font-size:12pt;letter-spacing:.3em;color:var(--gold);margin-top:3mm;text-transform:uppercase}
+.toc .side .q{position:absolute;left:16mm;bottom:30mm;right:10mm;font-family:"Songti SC",serif;font-size:15pt;line-height:1.7;color:#F1E6CC;letter-spacing:.08em}
+.toc .side .q small{display:block;font-family:Baskerville,Georgia,serif;font-style:italic;font-size:10pt;color:var(--gold);letter-spacing:.04em;margin-top:2mm}
+.toc .list{flex:1;padding:26mm 18mm 0 14mm}
+.toc .item{display:flex;align-items:baseline;padding:3.6mm 0;border-bottom:.25mm solid var(--line)}
+.toc .item .n{font-family:Baskerville,Georgia,serif;font-size:15pt;color:var(--red);width:12mm}
+.toc .item .t{font-family:"Songti SC",serif;font-weight:700;font-size:12.2pt;color:var(--navy);letter-spacing:.04em}
+.toc .item .t small{display:block;font-family:Baskerville,Georgia,serif;font-weight:400;font-style:italic;font-size:8.2pt;color:var(--mute);letter-spacing:.02em;margin-top:.4mm}
+.toc .item .p{margin-left:auto;font-family:Baskerville,Georgia,serif;font-size:11pt;color:var(--navy)}
+.toc .upd{margin-top:8mm;font-size:7.6pt;color:var(--mute);line-height:1.7}
+
+/* ---------- section opener (navy) ---------- */
+.opener{background:var(--navy);color:#fff}
+.opener .num-big{position:absolute;right:16mm;top:30mm;font-family:Baskerville,Georgia,serif;font-size:150pt;line-height:1;color:transparent;-webkit-text-stroke:.5mm rgba(196,154,44,.55)}
+.opener .body{position:absolute;left:22mm;right:22mm;top:112mm}
+.opener .eyebrow{font-family:Baskerville,Georgia,serif;font-size:10pt;letter-spacing:.3em;color:var(--gold);text-transform:uppercase}
+.opener h1{font-family:"Songti SC",serif;font-weight:700;font-size:30pt;letter-spacing:.08em;line-height:1.4;margin:5mm 0 0}
+.opener .lead{font-family:"Songti SC",serif;font-size:13pt;color:#F1E6CC;letter-spacing:.08em;margin-top:6mm;line-height:1.8}
+.opener .rule{width:30mm;height:.8mm;background:var(--red);margin:9mm 0}
+.opener .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;margin-top:2mm}
+.opener .facts div{border-left:.4mm solid var(--gold);padding-left:4mm}
+.opener .facts b{display:block;color:#fff;font-family:Baskerville,Georgia,serif;font-weight:400;font-size:20pt;line-height:1.2}
+.opener .facts span{font-size:8.6pt;color:rgba(255,255,255,.75)}

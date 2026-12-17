@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>2027 西班牙暑期游学白皮书</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.nw{white-space:nowrap}
+ul.dot{margin:0;padding-left:4.2mm}
+ul.dot li{margin:0 0 1.3mm}
+figure{margin:0}
+.fig{position:relative}
+.fig img{display:block;width:100%;height:100%;object-fit:cover;border-radius:1.2mm}
+.fig figcaption{font-size:7.3pt;color:var(--mute);margin-top:1.2mm;text-align:center;letter-spacing:.03em;line-height:1.35}
+.k{font-family:Baskerville,Georgia,serif;font-size:8pt;letter-spacing:.2em;color:var(--gold-d);text-transform:uppercase}
+
+/* cover */
+.cover .photo{height:160mm}
+.cover .stripe{top:160mm}
+.cover .body{top:174mm}
+.cover .yr{font-family:Baskerville,Georgia,serif;font-size:30pt;letter-spacing:.32em;color:var(--gold);line-height:1;margin-top:5mm}
+.cover h1{font-size:33pt;letter-spacing:.1em;margin-top:4mm}
+.cover .tagline{font-size:13pt;margin-top:6mm}
+.cover .keys{margin-top:11mm}
+.cover .photo .lab{position:absolute;right:6mm;bottom:4mm;font-size:7.4pt;color:#fff;letter-spacing:.08em;text-shadow:0 0 2mm rgba(0,0,0,.7)}
+
+/* toc */
+.toc .list{padding-top:20mm}
+.toc .item{padding:2.9mm 0}
+.toc .item .t{font-size:11.8pt}
+
+/* preface */
+.pre .hero{height:90mm;margin-bottom:7mm}
+.pre .txt p{font-family:"Songti SC",serif;font-size:11.4pt;line-height:2.05;letter-spacing:.04em;color:#26304A;text-indent:2em;margin-bottom:3mm;text-align:justify}
+.pre .quote{margin:6mm 0 7mm;padding:5mm 7mm;background:var(--navy);color:#fff;border-radius:1.6mm;display:flex;align-items:baseline;gap:6mm}
+.pre .quote .es{font-size:17pt;font-style:italic;color:var(--gold)}
+.pre .quote .zh{font-family:"Songti SC";font-size:11.5pt;color:#F1E6CC;letter-spacing:.1em}
+.pre .three{display:grid;grid-template-columns:repeat(3,1fr);gap:4.5mm}
+.pre .three .card{border-top:1.1mm solid var(--navy);padding:4mm 4.2mm}
+.pre .three .card:nth-child(2){border-top-color:var(--red)}
+.pre .three .card:nth-child(3){border-top-color:var(--gold)}
+.pre .three p{font-size:8.9pt;line-height:1.7}
+
+/* overview */
+table.facts{width:100%;border-collapse:collapse;background:var(--paper);border-radius:1.6mm;overflow:hidden;font-size:9.4pt;line-height:1.55}
+table.facts th{width:27mm;text-align:left;vertical-align:top;background:var(--navy);color:#fff;font-weight:600;padding:3.1mm 3.4mm;border-bottom:.25mm solid rgba(255,255,255,.14);letter-spacing:.06em}
+table.facts td{text-align:left;padding:3.1mm 4mm;border-bottom:.25mm solid #EEE7DA}
+table.facts tr:last-child th,table.facts tr:last-child td{border-bottom:0}
+table.facts .tbd{display:inline-block;font-size:7.6pt;line-height:1;padding:1mm 1.8mm;border-radius:4mm;background:#F6E3E1;color:var(--red);margin-left:1.6mm;vertical-align:.3mm}
+.ov .daily{display:flex;align-items:center;gap:3mm;margin:5mm 0 5mm;flex-wrap:nowrap}
+.ov .daily .lab{flex:none;font-family:"Songti SC";font-weight:700;color:var(--navy);font-size:11pt;letter-spacing:.06em;margin-right:1mm}
+.ov .daily span.tag{font-size:8.4pt;padding:1.6mm 2.6mm;margin:0}
+.ov .gift{display:grid;grid-template-columns:repeat(5,1fr);gap:3mm}
+.ov .gift .card{padding:3.6mm 3.2mm;text-align:center}
+.ov .gift .n{font-family:Baskerville,Georgia,serif;font-size:16pt;color:var(--red);line-height:1}
+.ov .gift p{font-size:8.3pt;line-height:1.55;margin-top:1.6mm;text-align:center}
+.ov .ovpics{display:grid;grid-template-columns:repeat(3,1fr);gap:3.5mm;margin-top:5mm}
+.ov .ovpics img{height:30mm}
+.ov .gift p small{display:block;color:var(--mute);font-size:7.3pt;margin-top:.6mm}
+
+/* highlights */
+.hl6 .hero{height:66mm;margin-bottom:6mm}
+.hl6 .grid{display:grid;grid-template-columns:1fr 1fr;gap:4.5mm}
+.hl6 .card{display:flex;gap:4mm;padding:4.6mm 5mm;min-height:39mm}
+.hl6 .card .n{flex:none;width:9mm;height:9mm;border-radius:50%;background:var(--navy);color:#fff;font-family:Baskerville,Georgia,serif;font-size:11pt;display:flex;align-items:center;justify-content:center;margin-top:.4mm}
+.hl6 .card:nth-child(4n+2) .n,.hl6 .card:nth-child(4n+3) .n{background:var(--red)}
+.hl6 .card h3{font-size:10.8pt;margin-bottom:1.4mm}
+.hl6 .card p{font-size:9pt;line-height:1.72}
+
+/* why salamanca */
+.why2 .top{display:grid;grid-template-columns:72mm 1fr;gap:6mm}
+.why2 .top .fig{height:126mm}
+.why2 .rs{display:flex;flex-direction:column;gap:4mm}
+.why2 .r{display:flex;gap:3.6mm}
+.why2 .r .n{flex:none;font-family:Baskerville,Georgia,serif;font-size:21pt;color:var(--gold);line-height:1;width:9mm}
+.why2 .r h3{font-size:10.6pt;margin-bottom:1mm}
+.why2 .r p{font-size:9pt;line-height:1.72}
+.why2 .band{margin-top:7mm;background:var(--navy);border-radius:1.6mm;display:grid;grid-template-columns:repeat(3,1fr);padding:5.5mm 6mm;color:#fff}
+.why2 .band div{border-left:.4mm solid var(--gold);padding-left:4mm}
+.why2 .band b{display:block;color:#fff;font-family:Baskerville,Georgia,serif;font-weight:400;font-size:21pt;line-height:1.15}
+.why2 .band span{font-size:8.4pt;color:rgba(255,255,255,.78)}
+.why2 .night{height:52mm;margin-top:6mm}
+
+/* course */
+.course .goal{background:var(--navy);color:#fff;border-radius:1.6mm;padding:5mm 6mm;margin-bottom:5mm}
+.course .goal h3{color:var(--gold);font-family:"Songti SC";font-size:11.6pt;margin-bottom:2mm}
+.course .goal ul{margin:0;padding-left:4.4mm;display:grid;grid-template-columns:1fr 1fr;column-gap:8mm;font-size:9.2pt;line-height:1.8;color:#EEF1F6}
+table.topics{width:100%;border-collapse:collapse;background:var(--paper);font-size:9pt;line-height:1.5;border-radius:1.6mm;overflow:hidden}
+table.topics th{background:#F2EADB;color:var(--navy);font-weight:600;text-align:left;padding:2.2mm 3mm;font-size:8.6pt}
+table.topics td{padding:2.3mm 3mm;border-bottom:.25mm solid #EEE7DA;vertical-align:top}
+table.topics td.d{width:16mm;font-family:Baskerville,Georgia,serif;color:var(--red);font-size:11pt;white-space:nowrap}
+table.topics td.t{width:38mm;font-weight:600;color:var(--navy)}
+.course .way{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:5mm}
+.course .way .card{padding:4mm 4.4mm}
+.course .way p{font-size:8.8pt;line-height:1.7}
+.course .pics{display:grid;grid-template-columns:1.35fr 1fr;gap:4mm;margin-top:5mm;height:50mm}
+
+/* phrases */
+table.ph{width:100%;border-collapse:collapse;background:var(--paper);border-radius:1.6mm;overflow:hidden}
+table.ph th{background:var(--navy);color:#fff;text-align:left;font-weight:600;font-size:8.4pt;padding:2.3mm 3mm;letter-spacing:.04em}
+table.ph td{padding:2.25mm 3mm;border-bottom:.25mm solid #EEE7DA;vertical-align:middle;font-size:9.2pt;line-height:1.4}
+table.ph tr:nth-child(even) td{background:#FBF8F2}
+table.ph td.n{width:8mm;color:var(--mute);font-family:Baskerville,Georgia,serif;text-align:center}
+table.ph td.es{font-family:Baskerville,Georgia,serif;font-size:11pt;color:var(--navy);width:73mm}
+table.ph td.s{color:var(--mute);font-size:8.2pt;width:24mm;white-space:nowrap}
+.phr .sos{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:5mm}
+.phr .sos .card{border-left:1.2mm solid var(--red);padding:3.8mm 4.6mm}
+.phr .sos .es{font-size:12.5pt;color:var(--red)}
+.phr .sos p{font-size:8.8pt;line-height:1.6}
+.phr .pics{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3.5mm;margin-top:5mm;height:44mm}
+
+/* itinerary overview */
+table.iti{width:100%;border-collapse:collapse;background:var(--paper);border-radius:1.6mm;overflow:hidden;font-size:8.6pt;line-height:1.48}
+table.iti th{background:var(--navy);color:#fff;font-weight:600;text-align:left;padding:2.2mm 2.6mm;font-size:8.2pt;letter-spacing:.04em}
+table.iti td{text-align:left;padding:2.05mm 2.6mm;border-bottom:.25mm solid #EEE7DA;vertical-align:top}
+table.iti tr:nth-child(even) td{background:#FBF8F2}
+table.iti td.d{font-family:Baskerville,Georgia,serif;font-size:12pt;color:var(--red);width:11mm;white-space:nowrap}
+table.iti td.t{font-weight:600;color:var(--navy);width:33mm}
+table.iti td.c{width:19mm;color:var(--mute);white-space:nowrap}
+.iti-map{display:grid;grid-template-columns:92mm 1fr;gap:6mm;margin-top:5mm;align-items:center}
+.iti-map svg{width:92mm;height:62mm;background:var(--paper);border-radius:1.6mm;display:block}
+.iti-map .leg{font-size:8.6pt;line-height:1.65}
+.iti-map .leg div{display:flex;gap:2mm;padding:1.3mm 0;border-bottom:.25mm solid var(--line)}
+.iti-map .leg b{width:17mm;white-space:nowrap;flex:none;font-family:Baskerville,Georgia,serif;font-weight:400;color:var(--red);font-size:10pt}
+
+/* day pages */
+.days .day{padding:4.2mm 0 4.4mm;border-bottom:.25mm solid var(--line)}
+.days .day:first-of-type{padding-top:0}
+.days .day:last-of-type{border-bottom:0}
+.days .dh{display:flex;align-items:baseline;gap:3.4mm;margin-bottom:1.8mm}
+.days .dh .dn{font-family:Baskerville,Georgia,serif;font-size:21pt;line-height:1;color:var(--red);width:13mm;flex:none}
+.days .dh h2{margin:0;font-size:12.6pt}
+.days .dh .es{font-size:9pt;font-style:italic;color:var(--gold-d);margin-left:auto;white-space:nowrap}
+.days .body{padding-left:16.4mm}
+.days ul.dot{font-size:9pt;line-height:1.66}
+.days ul.dot li{margin-bottom:.8mm}
+.days .strip{display:grid;gap:3mm;margin-top:2.4mm}
+.days .strip .fig img{height:32mm}
+.days.p10 .strip .fig img{height:40mm}
+.days.p12 .strip .fig img{height:54mm}
+.days.p12 .day{padding:7mm 0 8mm}
+.days.p11 .day{padding:3.4mm 0 3.6mm}
+.days.p11 .strip .fig img{height:29mm}
+.days .tip{font-size:8pt;color:#6B4E0E;background:#F6EEDC;border-radius:1.2mm;padding:2mm 3mm;margin-top:2mm;line-height:1.6}
+
+/* cities */
+.city .hero{height:70mm;margin-bottom:5mm}
+.city .intro{font-size:9.6pt;line-height:1.8;margin-bottom:5mm}
+.city .lm{display:grid;grid-template-columns:1fr 1fr;gap:4.5mm}
+.city .lm .card{display:grid;grid-template-columns:34mm 1fr;gap:4mm;padding:3.6mm}
+.city .lm .card .fig img{height:38mm}
+.city .lm h3{font-size:10.4pt}
+.city .lm p{font-size:8.6pt;line-height:1.66}
+.city2 .blk{display:grid;grid-template-columns:1fr;gap:3.6mm;margin-bottom:6mm}
+.city2 .blk .fig img{height:72mm}
+.city2 .blk .row{display:grid;grid-template-columns:1fr 50mm;gap:5mm;align-items:start}
+.city2 .blk .row .fig img{height:44mm}
+.city2 h2 .es{font-family:Baskerville,Georgia,serif;font-weight:400;font-style:italic;font-size:10pt;color:var(--gold-d);margin-left:2.4mm}
+.city2 p{font-size:9.2pt;line-height:1.78}
+.city2 .see{margin-top:2mm}
+.city2 .lab{position:absolute;left:4mm;bottom:3mm;font-size:7.4pt;color:#fff;letter-spacing:.06em;text-shadow:0 0 2mm rgba(0,0,0,.75)}
+
+/* culture */
+.cult .item{display:grid;grid-template-columns:62mm 1fr;gap:6mm;margin-bottom:6mm;align-items:start}
+.cult .item.rev{grid-template-columns:1fr 62mm}
+.cult .item .fig img{height:78mm}
+.cult .item h2 .es{font-family:Baskerville,Georgia,serif;font-weight:400;font-style:italic;font-size:10pt;color:var(--gold-d);margin-left:2.4mm}
+.cult .item p{font-size:9.5pt;line-height:1.85;margin-bottom:2mm}
+.cult .snack{display:grid;grid-template-columns:repeat(4,1fr);gap:3.5mm}
+.cult .snack .fig img{height:34mm}
+
+/* life */
+.life2 .top{display:grid;grid-template-columns:1fr 66mm;gap:6mm}
+.life2 .top .fig img{height:86mm}
+.life2 .blk{margin-bottom:4.4mm}
+.life2 .blk p{font-size:9.3pt;line-height:1.8}
+.life2 .flow{display:flex;align-items:stretch;gap:0;margin:5mm 0 5mm}
+.life2 .flow div{flex:1;background:var(--paper);padding:3.4mm 3mm;text-align:center;font-size:8.6pt;line-height:1.5;border-right:.25mm solid var(--line)}
+.life2 .flow div:first-child{border-radius:1.6mm 0 0 1.6mm}
+.life2 .flow div:last-child{border-radius:0 1.6mm 1.6mm 0;border-right:0}
+.life2 .flow b{display:block;font-family:"Songti SC";font-size:10.4pt;margin-bottom:.6mm}
+.life2 .facts{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.life2 .facts .card{padding:3.6mm 4.4mm}
+.life2 .facts p{font-size:8.8pt;line-height:1.66}
+
+/* safety */
+.safe .grid{display:grid;grid-template-columns:1fr 1fr;gap:4.5mm}
+.safe .card{padding:5mm 5.4mm;border-top:1.1mm solid var(--navy);min-height:37mm}
+.safe .card p{font-size:9.5pt !important;line-height:1.8 !important}
+.safe .card:nth-child(2),.safe .card:nth-child(3){border-top-color:var(--red)}
+.safe .card p{font-size:9pt;line-height:1.72}
+.safe .sos{margin-top:5mm;background:var(--navy);color:#fff;border-radius:1.6mm;padding:5mm 6mm;display:grid;grid-template-columns:1fr 1fr 1fr;gap:5mm}
+.safe .sos b{display:block;color:var(--gold);font-family:Baskerville,Georgia,serif;font-weight:400;font-size:17pt;line-height:1.2;margin-bottom:1.2mm}
+.safe .sos b.zh{font-family:"Songti SC";font-weight:700;font-size:12.5pt;line-height:1.55;margin-bottom:1.2mm}
+.safe .sos span{font-size:8.3pt;color:rgba(255,255,255,.82);line-height:1.5;display:block}
+.safe .rules{margin-top:5mm}
+.safe .rules{min-height:0 !important}
+.safe .parent{margin-top:4.5mm;min-height:0 !important;border-top-color:var(--gold) !important}
+.safe .parent ul{display:grid;grid-template-columns:1fr 1fr;column-gap:8mm;font-size:9.2pt;line-height:1.75}
+.safe .rules ol{margin:0;padding-left:5mm;display:grid;grid-template-columns:1fr 1fr;column-gap:8mm;row-gap:1.6mm;font-size:9.4pt;line-height:1.8}
+
+/* apply & visa */
+.steps{display:flex;gap:2.6mm;margin-bottom:6mm}
+.steps div{flex:1;background:var(--paper);border-radius:1.4mm;padding:3.4mm 2.4mm 3mm;text-align:center;position:relative;font-size:8.3pt;line-height:1.45}
+.steps div b{display:block;font-family:Baskerville,Georgia,serif;font-weight:400;font-size:15pt;color:var(--red);line-height:1.1;margin-bottom:1mm}
+table.visa{width:100%;border-collapse:collapse;background:var(--paper);border-radius:1.6mm;overflow:hidden;font-size:8.8pt;line-height:1.55}
+table.visa th{width:27mm;white-space:nowrap;text-align:left;vertical-align:top;background:#F2EADB;color:var(--navy);font-weight:600;padding:2.3mm 3mm;border-bottom:.25mm solid #fff}
+table.visa td{text-align:left;padding:2.8mm 3.4mm;border-bottom:.25mm solid #EEE7DA}
+.visa2 .two{display:grid;grid-template-columns:1fr 1fr;gap:4.5mm;margin-top:5mm}
+.visa2 .two .card{padding:4mm 4.6mm}
+.visa2 .two ul{font-size:8.7pt;line-height:1.65}
+
+/* fees */
+.fee .price{background:var(--navy);color:#fff;border-radius:1.6mm;padding:6mm 7mm;display:flex;align-items:center;gap:8mm;margin-bottom:5.5mm}
+.fee .price .big{flex:none;font-family:"Songti SC";font-weight:700;font-size:20pt;letter-spacing:.06em;color:#fff}
+.fee .price .big small{display:block;white-space:nowrap;font-family:Baskerville,Georgia,serif;font-weight:400;font-size:9pt;color:var(--gold);letter-spacing:.2em;text-transform:uppercase;margin-bottom:1mm}
+.fee .price p{font-size:9pt;color:#E3E8F1;line-height:1.7;border-left:.4mm solid var(--gold);padding-left:6mm}
+.fee .col{display:grid;grid-template-columns:1fr 1fr;gap:4.5mm}
+.fee .card{padding:4.4mm 5mm}
+.fee .card h2{font-size:12pt}
+.fee .card.in{border-top:1.1mm solid var(--navy)}
+.fee .card.out{border-top:1.1mm solid var(--red)}
+.fee .card.extra{border-top:1.1mm solid var(--gold);margin-top:4.5mm}
+.fee ul.dot{font-size:8.9pt;line-height:1.68}
+.fee .extra ul{columns:2;column-gap:10mm}
+.fee .extra ul li{break-inside:avoid}
+
+/* checklist */
+.chk .grid{display:grid;grid-template-columns:1fr 1fr;gap:4.5mm}
+.chk .card{padding:4.2mm 5mm}
+.chk .card h3{display:flex;align-items:center;gap:2mm;font-size:10.6pt;margin-bottom:1.6mm}
+.chk .card h3 i{font-style:normal;display:inline-flex;width:6.4mm;height:6.4mm;border-radius:50%;background:var(--red);color:#fff;font-size:8pt;align-items:center;justify-content:center;font-family:Baskerville,Georgia,serif}
+.chk ul.box{list-style:none;margin:0;padding:0;font-size:8.9pt;line-height:1.66}
+.chk ul.box li{padding-left:5mm;position:relative;margin-bottom:.7mm}
+.chk ul.box li:before{content:"";position:absolute;left:0;top:1.3mm;width:2.6mm;height:2.6mm;border:.3mm solid var(--navy);border-radius:.5mm}
+.chk .count{margin-top:5mm;padding:4.6mm 5mm}
+.chk .cd{display:grid;grid-template-columns:repeat(5,1fr);gap:3mm;margin-top:1mm}
+.chk .cd div{font-size:8.5pt;line-height:1.6;border-top:.8mm solid var(--gold);padding-top:2mm}
+.chk .cd b{display:block;font-family:"Songti SC";font-size:10.6pt;color:var(--red);margin-bottom:.8mm}
+.chk .note2{margin-top:5mm;font-size:8.4pt;color:var(--mute);line-height:1.7}
+
+/* faq */
+.faq .q{padding:3.4mm 0 3.6mm;border-bottom:.25mm solid var(--line)}
+.faq .q:first-of-type{padding-top:0}
+.faq .q h3{display:flex;gap:2.6mm;font-size:10.4pt;margin-bottom:1.2mm}
+.faq .q h3 i{font-style:normal;font-family:Baskerville,Georgia,serif;color:var(--red);font-size:12pt;line-height:1.2}
+.faq .q p{font-size:9pt;line-height:1.74;padding-left:6.2mm}
+
+/* back */
+.back{background:var(--navy);color:#fff;text-align:center}
+.back .poem{position:absolute;font-family:"Songti SC";letter-spacing:.08em;color:#F1E6CC;text-align:center}
+.back .hello{position:absolute;left:0;right:0}
+.back .hello .zh{font-family:"Songti SC";font-weight:700;letter-spacing:.12em}
+.back .hello .es{font-family:Baskerville,Georgia,serif;font-style:italic;color:var(--gold);margin-top:3mm}
+.back .stripe{position:absolute;left:85mm;width:40mm;height:1.6mm;background:linear-gradient(90deg,var(--red) 0 33%,var(--gold) 33% 67%,var(--red) 67%)}
+.back .qr{position:absolute;background:#fff;border-radius:2.4mm}
+.back .qr img{width:100%;display:block}
+.back .qr div{color:var(--navy);font-size:8.6pt;margin-top:1.6mm;letter-spacing:.12em}
+.back .credit{position:absolute;left:22mm;right:22mm;bottom:12mm;font-size:6.8pt;line-height:1.7;color:rgba(255,255,255,.55);text-align:center}
+.back .poem{top:46mm;font-size:12.6pt;line-height:2.1;left:20mm;right:20mm}
+.back .stripe{top:133mm}
+.back .hello{top:142mm}
+.back .hello .zh{font-size:18pt}
+.back .hello .es{font-size:20pt}
+.back .qr{top:186mm;width:52mm;left:79mm;padding:5mm 5mm 3mm}
+</style>
+</head>
+<body>
+
+<!-- 1 cover -->
+<section class="page cover">
+  <div class="photo"><img src="assets/cover.jpg" alt=""></div>
+  <div class="stripe"></div>
+  <div class="body">
+    <div class="eyebrow">Verano en España · Salamanca</div>
+    <div class="yr">2027</div>
+    <h1>西班牙暑期游学白皮书</h1>
+    <div class="tagline">西班牙 · 盛夏奇遇营<br>赴一场西语与伊比利亚的夏日之约</div>
+    <div class="keys"><span>12–18 岁</span><span>十天九夜</span><span>萨拉曼卡 · 马德里</span></div>
+  </div>
+  <div class="foot"><span>封面：萨拉曼卡主广场（Plaza Mayor）</span><span class="es">¡Vamos a hablar español!</span></div>
+</section>
+
+<!-- 2 contents -->
+<section class="page toc">
+  <div class="side">
+    <div class="big">目<br>录</div>
+    <div class="es">Índice</div>
+    <div class="q">每一句西语，<br>都是解锁西班牙的钥匙<small>Cada frase en español es una llave.</small></div>
+  </div>
+  <div class="list">
+    <div class="item"><span class="n">00</span><span class="t">前言<small>Prólogo</small></span><span class="p">03</span></div>
+    <div class="item"><span class="n">01</span><span class="t">项目总览<small>El programa de un vistazo</small></span><span class="p">04</span></div>
+    <div class="item"><span class="n">02</span><span class="t">核心亮点<small>Lo más destacado</small></span><span class="p">05</span></div>
+    <div class="item"><span class="n">03</span><span class="t">为什么是萨拉曼卡<small>¿Por qué Salamanca?</small></span><span class="p">06</span></div>
+    <div class="item"><span class="n">04</span><span class="t">课程设计与随身西语卡<small>Curso y frases útiles</small></span><span class="p">07–08</span></div>
+    <div class="item"><span class="n">05</span><span class="t">十天行程<small>Itinerario día a día</small></span><span class="p">09–13</span></div>
+    <div class="item"><span class="n">06</span><span class="t">目的地城市<small>Las ciudades</small></span><span class="p">14–16</span></div>
+    <div class="item"><span class="n">07</span><span class="t">西班牙文化名片<small>Cultura española</small></span><span class="p">17</span></div>
+    <div class="item"><span class="n">08</span><span class="t">住宿与生活<small>Alojamiento y vida diaria</small></span><span class="p">18</span></div>
+    <div class="item"><span class="n">09</span><span class="t">安全保障<small>Seguridad</small></span><span class="p">19</span></div>
+    <div class="item"><span class="n">10</span><span class="t">报名与签证<small>Inscripción y visado</small></span><span class="p">20</span></div>
+    <div class="item"><span class="n">11</span><span class="t">费用说明<small>Precio y condiciones</small></span><span class="p">21</span></div>
+    <div class="item"><span class="n">12</span><span class="t">行前准备与常见问题<small>Antes de viajar y preguntas frecuentes</small></span><span class="p">22–23</span></div>
+    <p class="upd">本白皮书信息更新至 2026 年 12 月。2027 年营期的具体日期与价格待公布；签证、入境等政策以西班牙及欧盟官方最新公布为准。</p>
+  </div>
+</section>
+
+<!-- 3 preface -->
+<section class="page std pre">
+  <div class="ph"><div class="eyebrow">Prólogo</div><h1>赴一场西语与伊比利亚的夏日之约</h1><div class="sub">写给同学和家长</div><div class="rule"><i></i><i></i></div></div>
+  <div class="fig hero"><img src="assets/aqueduct.jpg" alt=""></div>
+  <div class="txt">
+    <p>当萨拉曼卡的石板路映着阳光，阿维拉的城墙守着时光，塞戈维亚的水道桥横跨近两千年，马德里的街头藏着热烈——西班牙的美好，需要一句地道的西语去打开。</p>
+    <p>这不是走马观花的旅行，也不是把教室搬到国外。十天里，同学们上午在课堂学最常用的西语，下午走进城市，把刚学会的句子用在点餐、问路和购物里；以世界遗产古城萨拉曼卡为营地，再到周边古城一日游，最后在首都马德里收尾。</p>
+  </div>
+  <div class="quote"><span class="es">¡Vamos a hablar español!</span><span class="zh">一起说西语吧！</span></div>
+  <div class="three">
+    <div class="card"><div class="k">Contenido</div><h3>这份白皮书讲什么</h3><p>课程、十天行程、目的地城市、住宿生活、安全保障和费用，一次讲清楚。</p></div>
+    <div class="card"><div class="k">Antes de viajar</div><h3>出行必读</h3><p>申根签证要点、未成年人出境材料、欧盟入境新规，以及行前清单和常见问题。</p></div>
+    <div class="card"><div class="k">Actualización</div><h3>信息时效</h3><p>内容更新至 2026 年 12 月。营期日期与价格待公布，政策以官方最新公布为准。</p></div>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">03</span></div>
+</section>
+
+<!-- 4 overview -->
+<section class="page std ov">
+  <div class="ph"><div class="eyebrow">01 · El programa de un vistazo</div><h1>项目总览</h1><div class="sub">为西班牙黄金路线量身定制</div><div class="rule"><i></i><i></i></div></div>
+  <table class="facts">
+    <tr><th>项目名称</th><td>2027 西班牙盛夏奇遇营（萨拉曼卡西语游学）</td></tr>
+    <tr><th>营期</th><td>2027 年 7 月中旬，十天九夜<span class="tbd">具体日期待公布</span></td></tr>
+    <tr><th>目的地</th><td>萨拉曼卡（营地）· 阿维拉 / 塞戈维亚 / 托莱多（三选一，一日游）· 马德里</td></tr>
+    <tr><th>招生对象</th><td>12–18 岁中学生；零基础或入门级均可，按水平适配教学</td></tr>
+    <tr><th>西语课程</th><td>第 3–7 天上午上西语课，共 5 个上午；西班牙本土老师授课，中文老师辅助入门</td></tr>
+    <tr><th>班型</th><td>小班教学，可按需升级为一对一课堂</td></tr>
+    <tr><th>文化体验</th><td>城市深度游、弗拉门戈舞蹈课、西班牙美食、骑马或高尔夫（二选一）、可选音乐会与舞台演出</td></tr>
+    <tr><th>住宿</th><td>西班牙寄宿家庭</td></tr>
+    <tr><th>餐饮与交通</th><td>营期内统一安排；每日营养午餐 / 点心；往返国际机票为经济舱</td></tr>
+    <tr><th>结营</th><td>结营证书，附老师的个性化评语</td></tr>
+    <tr><th>费用</th><td>以 2027 年正式报价为准<span class="tbd">待公布</span>　包含与不包含项目见第 21 页</td></tr>
+  </table>
+  <div class="daily"><span class="lab">每日包含</span><span class="tag">核心课程</span><span class="tag red">实景模拟</span><span class="tag gold">路线攻略</span><span class="tag">学习物料</span><span class="tag red">营养午餐 / 点心</span></div>
+  <h2>专属增值福利</h2>
+  <div class="gift">
+    <div class="card"><div class="n">01</div><p>定制教材套装<small>课本 + 练习册 + 黄金路线西语口袋手册</small></p></div>
+    <div class="card"><div class="n">02</div><p>结营证书<small>含个性化评语</small></p></div>
+    <div class="card"><div class="n">03</div><p>高频词卡<small>图文版，覆盖四大核心城市场景</small></p></div>
+    <div class="card"><div class="n">04</div><p>合影纪念册<small>记录十天的西班牙夏天</small></p></div>
+    <div class="card"><div class="n">05</div><p>西语学习影视资料<small>会员资源，黄金路线专项课</small></p></div>
+  </div>
+  <div class="ovpics">
+    <figure class="fig"><img src="assets/class1.jpg" alt=""></figure>
+    <figure class="fig"><img src="assets/dance.jpg" alt=""></figure>
+    <figure class="fig"><img src="assets/sal_bridge.jpg" alt=""></figure>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">04</span></div>
+</section>
+
+<!-- 5 highlights -->
+<section class="page std hl6">
+  <div class="ph"><div class="eyebrow">02 · Lo más destacado</div><h1>核心亮点</h1><div class="sub">一日西语时光，尽藏伊比利亚韵</div><div class="rule"><i></i><i></i></div></div>
+  <div class="fig hero"><img src="assets/group.jpg" alt="" style="object-position:50% 40%"></div>
+  <div class="grid">
+    <div class="card"><span class="n">1</span><div><h3>黄金路线深度绑定</h3><p>聚焦萨拉曼卡、阿维拉、塞戈维亚、马德里四大核心城市，课堂内容对应当地的吃、逛、玩、行，学完就能用。</p></div></div>
+    <div class="card"><span class="n">2</span><div><h3>本土师资双师授课</h3><p>西班牙老师教地道发音，分享本地人才知道的好去处；中文老师帮零基础同学入门，高频表达手把手练。</p></div></div>
+    <div class="card"><span class="n">3</span><div><h3>按水平灵活适配</h3><p>零基础、入门级都能参加。不按年龄分班，而是按西语水平和学习需求调整教学节奏。</p></div></div>
+    <div class="card"><span class="n">4</span><div><h3>不学用不上的语法</h3><p>聚焦旅行必备的短句和词汇，点餐、问路、购票、购物全覆盖，几天下来就能用西语办成身边的小事。</p></div></div>
+    <div class="card"><span class="n">5</span><div><h3>小班互动实训</h3><p>小班上课，模拟西班牙真实生活场景，开口机会多，老师当场纠正发音和表达。</p></div></div>
+    <div class="card"><span class="n">6</span><div><h3>专属旅行礼包</h3><p>专属行程单和结营手册，城市攻略、常用表达和行程信息都在里面，带回家也用得上。</p></div></div>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">05</span></div>
+</section>
+
+<!-- 6 why salamanca -->
+<section class="page std why2">
+  <div class="ph"><div class="eyebrow">03 · ¿Por qué Salamanca?</div><h1>为什么是萨拉曼卡</h1><div class="sub">在西班牙最古老的大学城学西语</div><div class="rule"><i></i><i></i></div></div>
+  <div class="top">
+    <figure class="fig"><img src="assets/sal_facade.jpg" alt="" style="height:118mm;object-position:50% 40%"><figcaption>萨拉曼卡大学主楼（Escuelas Mayores）的银匠式立面，<br>据说找到立面上的小青蛙，考试就会顺利</figcaption></figure>
+    <div class="rs">
+      <div class="r"><span class="n">1</span><div><h3>八百年的大学城</h3><p>萨拉曼卡大学 1218 年由莱昂国王阿方索九世创办，是西班牙现存最古老的大学。1492 年，在这里任教的学者内夫里哈（Antonio de Nebrija）出版了第一部西班牙语（卡斯蒂利亚语）语法书。</p></div></div>
+      <div class="r"><span class="n">2</span><div><h3>西语教学重镇</h3><p>萨拉曼卡大学参与西班牙语水平证书 DELE 的命题与阅卷。城里有许多面向外国学生的西语课堂，每年夏天都有世界各地的学生来这里学西语。</p></div></div>
+      <div class="r"><span class="n">3</span><div><h3>世界遗产古城</h3><p>老城 1988 年列入《世界遗产名录》，2002 年当选“欧洲文化之都”。满城金黄色的砂岩建筑，让它有了“金色之城”的别称。</p></div></div>
+      <div class="r"><span class="n">4</span><div><h3>安静、好走的小城</h3><p>老城不大，主要景点步行就能到；生活节奏舒缓，很适合第一次出国的中学生。</p></div></div>
+    </div>
+  </div>
+  <div class="band">
+    <div><b>1218</b><span>萨拉曼卡大学创办</span></div>
+    <div><b>1988</b><span>老城列入世界遗产</span></div>
+    <div><b>2002</b><span>当选欧洲文化之都</span></div>
+  </div>
+  <div class="fig night"><img src="assets/sal_night.jpg" alt="" style="object-position:50% 45%"></div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">06</span></div>
+</section>
+
+<!-- 7 course -->
+<section class="page std course">
+  <div class="ph"><div class="eyebrow">04 · Curso de español</div><h1>课程设计</h1><div class="sub">学最常用的西语，在真实场景里开口</div><div class="rule"><i></i><i></i></div></div>
+  <div class="goal"><h3>学习目标：营期结束时，同学们能够——</h3>
+    <ul><li>用西语自我介绍、打招呼、道谢和告别</li><li>在餐厅点餐，在商店问价、购物</li><li>问路、看懂常见标识，乘坐公共交通</li><li>遇到困难时，用西语清楚地求助</li></ul></div>
+  <table class="topics">
+    <tr><th>上课日</th><th>主题</th><th>学什么、在哪里用</th></tr>
+    <tr><td class="d">第 3 天</td><td class="t">西语入门</td><td>字母与发音、自我介绍、问候、数字；当天下午在古城里认读标识、跟人打招呼</td></tr>
+    <tr><td class="d">第 4 天</td><td class="t">西语进阶</td><td>时间与日程、兴趣爱好；结合下午的弗拉门戈课学动作和节奏的说法</td></tr>
+    <tr><td class="d">第 5 天</td><td class="t">城市与出行</td><td>方向、地点、问路和购票；下午登塔楼时找一找刚学过的地标</td></tr>
+    <tr><td class="d">第 6 天</td><td class="t">美食与点餐</td><td>食物词汇、点餐和结账；下午品尝西班牙传统小吃时现学现用</td></tr>
+    <tr><td class="d">第 7 天</td><td class="t">复习巩固</td><td>串起五天所学，完成一次情景对话展示</td></tr>
+  </table>
+  <p class="note" style="margin-top:1.8mm">课程主题为示例，按学员水平和当期安排调整。</p>
+  <div class="way">
+    <div class="card"><div class="k">Dos profesores</div><h3>双师授课</h3><p>西班牙本土老师主讲，中文老师帮零基础同学理解和入门。</p></div>
+    <div class="card"><div class="k">Grupos reducidos</div><h3>小班互动</h3><p>小班上课，人人有开口机会；有需要可升级为一对一课堂。</p></div>
+    <div class="card"><div class="k">Certificado</div><h3>评估与证书</h3><p>结营时颁发结营证书，附老师对每位同学的个性化评语。</p></div>
+  </div>
+  <div class="pics">
+    <figure class="fig"><img src="assets/class2.jpg" alt="" style="height:44mm"><figcaption>西语课堂</figcaption></figure>
+    <figure class="fig"><img src="assets/class3.jpg" alt="" style="height:44mm"><figcaption>小组练习</figcaption></figure>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">07</span></div>
+</section>
+
+<!-- 8 phrases -->
+<section class="page std phr">
+  <div class="ph"><div class="eyebrow">04 · Frases útiles</div><h1>随身西语卡</h1><div class="sub">12 句高频表达，落地就能用</div><div class="rule"><i></i><i></i></div></div>
+  <table class="ph">
+    <tr><th></th><th>西班牙语</th><th>中文意思</th><th>用在哪里</th></tr>
+    <tr><td class="n">1</td><td class="es">Hola, me llamo…</td><td>你好，我叫……</td><td class="s">自我介绍</td></tr>
+    <tr><td class="n">2</td><td class="es">Encantado. / Encantada.</td><td>很高兴认识你。（男生说 / 女生说）</td><td class="s">初次见面</td></tr>
+    <tr><td class="n">3</td><td class="es">¿Cómo se dice… en español?</td><td>……用西语怎么说？</td><td class="s">课堂</td></tr>
+    <tr><td class="n">4</td><td class="es">No entiendo. ¿Puede repetirlo, por favor?</td><td>我没听懂，您能再说一遍吗？</td><td class="s">课堂、问路</td></tr>
+    <tr><td class="n">5</td><td class="es">¿Dónde está la Plaza Mayor?</td><td>主广场在哪里？</td><td class="s">问路</td></tr>
+    <tr><td class="n">6</td><td class="es">¿Está lejos?</td><td>远吗？</td><td class="s">问路</td></tr>
+    <tr><td class="n">7</td><td class="es">¿Cuánto cuesta?</td><td>多少钱？</td><td class="s">购物</td></tr>
+    <tr><td class="n">8</td><td class="es">Quiero esto, por favor.</td><td>我要这个，谢谢。</td><td class="s">购物、点餐</td></tr>
+    <tr><td class="n">9</td><td class="es">Un vaso de agua, por favor.</td><td>请给我一杯水。</td><td class="s">餐厅</td></tr>
+    <tr><td class="n">10</td><td class="es">La cuenta, por favor.</td><td>请结账。</td><td class="s">餐厅</td></tr>
+    <tr><td class="n">11</td><td class="es">Soy alérgico / alérgica a…</td><td>我对……过敏。（男生说 / 女生说）</td><td class="s">就餐、就医</td></tr>
+    <tr><td class="n">12</td><td class="es">¿Me puede ayudar, por favor?</td><td>您能帮帮我吗？</td><td class="s">求助</td></tr>
+  </table>
+  <div class="sos">
+    <div class="card"><div class="es">¡Ayuda!</div><p>救命！遇到危险时大声呼救。</p></div>
+    <div class="card"><div class="es">¡Llame al 112, por favor!</div><p>请帮我拨打 112！112 是西班牙的紧急求助电话。</p></div>
+  </div>
+  <div class="pics">
+    <figure class="fig"><img src="assets/class1.jpg" alt="" style="height:38mm"><figcaption>课堂互动</figcaption></figure>
+    <figure class="fig"><img src="assets/whiteboard.jpg" alt="" style="height:38mm;object-position:50% 30%"><figcaption>课堂板书</figcaption></figure>
+    <figure class="fig"><img src="assets/riverside.jpg" alt="" style="height:38mm"><figcaption>课余时光</figcaption></figure>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">08</span></div>
+</section>
+
+<!-- 9 itinerary overview -->
+<section class="page std">
+  <div class="ph"><div class="eyebrow">05 · Itinerario</div><h1>十天行程总览</h1><div class="sub">上午学西语，下午走进城市</div><div class="rule"><i></i><i></i></div></div>
+  <table class="iti">
+    <tr><th>天</th><th>主题</th><th>上午</th><th>下午 / 晚上</th><th>城市</th></tr>
+    <tr><td class="d">D1</td><td class="t">抵达马德里，前往萨拉曼卡</td><td>抵达马德里巴拉哈斯机场，入境、提取行李</td><td>乘车前往萨拉曼卡，入住寄宿家庭，调整时差</td><td class="c">马德里 → 萨拉曼卡</td></tr>
+    <tr><td class="d">D2</td><td class="t">萨拉曼卡全景游</td><td>10:00 集合：萨拉曼卡大学、新旧大教堂、主广场</td><td>圣埃斯特万修道院、罗马桥、托尔梅斯河畔</td><td class="c">萨拉曼卡</td></tr>
+    <tr><td class="d">D3</td><td class="t">西语入门 + 建筑体验</td><td>西语课</td><td>旧大教堂、贝壳之家、古城庭院，“萨拉曼卡的天空”壁画</td><td class="c">萨拉曼卡</td></tr>
+    <tr><td class="d">D4</td><td class="t">西语进阶 + 弗拉门戈</td><td>西语课</td><td>弗拉门戈舞蹈课；晚上可选交响乐或钢琴演出</td><td class="c">萨拉曼卡</td></tr>
+    <tr><td class="d">D5</td><td class="t">西语 + 地标深度游</td><td>西语课</td><td>登大教堂塔楼俯瞰全城，寻找新大教堂门上的趣味石雕</td><td class="c">萨拉曼卡</td></tr>
+    <tr><td class="d">D6</td><td class="t">西语 + 美食品鉴</td><td>西语课（美食与点餐）</td><td>品尝西班牙传统小吃，体验地道美食</td><td class="c">萨拉曼卡</td></tr>
+    <tr><td class="d">D7</td><td class="t">西语 + 户外与艺术</td><td>西语课（复习巩固）</td><td>骑马或高尔夫体验（二选一）；晚上可选舞台剧或歌剧</td><td class="c">萨拉曼卡</td></tr>
+    <tr><td class="d">D8</td><td class="t">周边古城一日游</td><td colspan="2">阿维拉 / 塞戈维亚 / 托莱多三选一，当天往返；游古城区、历史街区，户外野餐</td><td class="c">古城往返</td></tr>
+    <tr><td class="d">D9</td><td class="t">自由活动</td><td colspan="2">整理行李；在带队老师陪同下购物，选购伴手礼</td><td class="c">萨拉曼卡</td></tr>
+    <tr><td class="d">D10</td><td class="t">马德里观光 + 返程</td><td>乘车前往马德里：太阳门广场、丽池公园、西班牙广场、马德里王宫</td><td>前往机场，搭乘返程航班</td><td class="c">萨拉曼卡 → 马德里</td></tr>
+  </table>
+  <div class="iti-map">
+    <svg viewBox="0 0 92 62" xmlns="http://www.w3.org/2000/svg" font-family="PingFang SC, sans-serif">
+      <rect x="0" y="0" width="92" height="62" fill="#FFFFFF"/>
+      <g stroke="#14284B" stroke-width=".55" fill="none">
+        <line x1="12.6" y1="10.7" x2="74.4" y2="33.4"/>
+      </g>
+      <g stroke="#B3262E" stroke-width=".5" stroke-dasharray="1.6 1.1" fill="none">
+        <line x1="12.6" y1="10.7" x2="43.0" y2="23.5"/>
+        <line x1="12.6" y1="10.7" x2="61.4" y2="11.4"/>
+        <line x1="12.6" y1="10.7" x2="64.2" y2="56.7"/>
+      </g>
+      <g fill="#B3262E"><circle cx="43.0" cy="23.5" r="1.3"/><circle cx="61.4" cy="11.4" r="1.3"/><circle cx="64.2" cy="56.7" r="1.3"/></g>
+      <g fill="#14284B"><circle cx="12.6" cy="10.7" r="2.1"/><circle cx="74.4" cy="33.4" r="2.1"/></g>
+      <g font-size="3.4" fill="#14284B" font-weight="600">
+        <text x="4.6" y="6.4">萨拉曼卡</text>
+        <text x="70.2" y="39.6">马德里</text>
+      </g>
+      <g font-size="3.1" fill="#B3262E">
+        <text x="39.2" y="28.8">阿维拉</text>
+        <text x="57.4" y="7.2">塞戈维亚</text>
+        <text x="66.6" y="57.8">托莱多</text>
+      </g>
+      <text x="3" y="59" font-size="2.5" fill="#5E6675">示意图，城市位置按经纬度标出</text>
+    </svg>
+    <div class="leg">
+      <div><b>D1 · D10</b><span>马德里 ↔ 萨拉曼卡，乘车约 2.5 小时</span></div>
+      <div><b>D8</b><span>萨拉曼卡 → 阿维拉，约 1 小时</span></div>
+      <div><b>D8</b><span>萨拉曼卡 → 塞戈维亚，约 2 小时</span></div>
+      <div><b>D8</b><span>萨拉曼卡 → 托莱多，约 2.5–3 小时</span></div>
+      <p class="note" style="margin-top:2mm">车程为单程大致时间，以实际路况为准。行程为示例，演出、体验项目和游览时长会根据当期安排、天气和航班时间调整，以出团通知为准。</p>
+    </div>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">09</span></div>
+</section>
+
+<!-- 10 days -->
+<section class="page std days p10">
+  <div class="ph"><div class="eyebrow">05 · Día a día</div><h1>每日安排</h1><div class="sub">第 1—2 天：抵达马德里，初识萨拉曼卡</div><div class="rule"><i></i><i></i></div></div>
+  <div class="day">
+    <div class="dh"><span class="dn">D1</span><h2>抵达与适应</h2><span class="es">Llegada a Madrid</span></div>
+    <div class="body">
+      <ul class="dot">
+        <li>抵达马德里巴拉哈斯机场，依次办理入境、提取行李，乘车前往萨拉曼卡（约 2.5 小时），入住寄宿家庭。</li>
+        <li>领取行程单，调整时差，熟悉环境。航班信息待定（经济舱）。</li>
+      </ul>
+      <div class="strip" style="grid-template-columns:repeat(4,1fr)">
+        <figure class="fig"><img src="assets/air_passport.jpg" alt=""><figcaption>入境边检</figcaption></figure>
+        <figure class="fig"><img src="assets/air_belt.jpg" alt=""><figcaption>提取行李</figcaption></figure>
+        <figure class="fig"><img src="assets/air_exit.jpg" alt=""><figcaption>出口</figcaption></figure>
+        <figure class="fig"><img src="assets/bus_salamanca.jpg" alt=""><figcaption>抵达萨拉曼卡</figcaption></figure>
+      </div>
+      <div class="tip">入境提示：2026 年 4 月起，申根区边境全面启用欧盟出入境系统（EES）。首次入境要在边检采集面部图像和指纹（12 岁以下免采指纹），护照不再盖章，请预留排队时间。</div>
+    </div>
+  </div>
+  <div class="day">
+    <div class="dh"><span class="dn">D2</span><h2>萨拉曼卡城市观光</h2><span class="es">Salamanca monumental</span></div>
+    <div class="body">
+      <ul class="dot">
+        <li>上午 10:00 集合。参观萨拉曼卡大学主楼，透过玻璃看古籍图书馆（约 1.5 小时）；新、旧大教堂，对比两种建筑风格（约 0.5 小时）；主广场（约 0.5 小时）；圣埃斯特万修道院，相传哥伦布远航前曾在这里寄居，向学者们讲述航海计划（约 0.5 小时）。</li>
+        <li>下午参观罗马桥（约 0.5 小时），沿托尔梅斯河岸散步，找一找桥头的古老石兽和小说《小癞子》主人公的雕像（约 2—3 小时）。含午餐与晚餐。</li>
+      </ul>
+      <div class="strip" style="grid-template-columns:repeat(5,1fr)">
+        <figure class="fig"><img src="assets/sal_uni.jpg" alt=""><figcaption>萨拉曼卡大学</figcaption></figure>
+        <figure class="fig"><img src="assets/sal_catin.jpg" alt=""><figcaption>大教堂内景</figcaption></figure>
+        <figure class="fig"><img src="assets/sal_plaza.jpg" alt=""><figcaption>主广场</figcaption></figure>
+        <figure class="fig"><img src="assets/sal_esteban.jpg" alt=""><figcaption>圣埃斯特万修道院</figcaption></figure>
+        <figure class="fig"><img src="assets/sal_bridge.jpg" alt=""><figcaption>罗马桥与大教堂</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">10</span></div>
+</section>
+
+<!-- 11 days -->
+<section class="page std days p11">
+  <div class="ph"><div class="eyebrow">05 · Día a día</div><h1>每日安排</h1><div class="sub">第 3—5 天：西语课开课，走进艺术与地标</div><div class="rule"><i></i><i></i></div></div>
+  <div class="day">
+    <div class="dh"><span class="dn">D3</span><h2>西语课程与建筑文化体验</h2><span class="es">Primera clase</span></div>
+    <div class="body">
+      <ul class="dot">
+        <li>上午西班牙语课：自我介绍、语言入门。</li>
+        <li>午餐后参观旧大教堂和贝壳之家（外墙嵌着 300 多枚扇贝壳，如今是公共图书馆）；游览古城庭院与花园（1—2 小时）；参观“萨拉曼卡的天空”（Cielo de Salamanca）星空穹顶壁画（约 0.5 小时）。</li>
+      </ul>
+      <div class="strip" style="grid-template-columns:repeat(3,1fr)">
+        <figure class="fig"><img src="assets/whiteboard.jpg" alt="" style="object-position:50% 30%"><figcaption>第一堂西语课</figcaption></figure>
+        <figure class="fig"><img src="assets/sal_conchas.jpg" alt=""><figcaption>贝壳之家</figcaption></figure>
+        <figure class="fig"><img src="assets/sal_garden.jpg" alt=""><figcaption>古城庭院</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="day">
+    <div class="dh"><span class="dn">D4</span><h2>语言课程与艺术体验</h2><span class="es">Flamenco</span></div>
+    <div class="body">
+      <ul class="dot">
+        <li>上午西班牙语课。</li>
+        <li>午餐后上弗拉门戈舞蹈课，跟着老师学基本舞步和拍手节奏。</li>
+        <li>晚上可选择欣赏交响乐或钢琴演出（视当期演出安排）。</li>
+      </ul>
+      <div class="strip" style="grid-template-columns:1fr 1fr">
+        <figure class="fig"><img src="assets/dance.jpg" alt="" style="height:31mm"><figcaption>弗拉门戈舞蹈课</figcaption></figure>
+        <figure class="fig"><img src="assets/piano.jpg" alt="" style="height:31mm"><figcaption>钢琴演出</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="day">
+    <div class="dh"><span class="dn">D5</span><h2>西语课程与地标探索</h2><span class="es">Las torres de la catedral</span></div>
+    <div class="body">
+      <ul class="dot">
+        <li>上午西班牙语课。</li>
+        <li>午餐后登上大教堂塔楼（Ieronimus 展览），在高处俯瞰全城。</li>
+        <li>在新大教堂的棕枝门（Puerta de Ramos）寻找 1992 年修复时加刻的“宇航员”和“吃冰淇淋的小怪兽”，听老师讲石雕背后的故事。</li>
+      </ul>
+      <div class="strip" style="grid-template-columns:1fr 1fr">
+        <figure class="fig"><img src="assets/sal_cat_ext.jpg" alt="" style="height:31mm;object-position:50% 40%"><figcaption>萨拉曼卡大教堂</figcaption></figure>
+        <figure class="fig"><img src="assets/sal_carving.jpg" alt="" style="height:31mm;object-position:50% 35%"><figcaption>大教堂门上的石雕</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">11</span></div>
+</section>
+
+<!-- 12 days -->
+<section class="page std days p12">
+  <div class="ph"><div class="eyebrow">05 · Día a día</div><h1>每日安排</h1><div class="sub">第 6—7 天：美食、户外与艺术</div><div class="rule"><i></i><i></i></div></div>
+  <div class="day">
+    <div class="dh"><span class="dn">D6</span><h2>西语课程与美食体验</h2><span class="es">Gastronomía</span></div>
+    <div class="body">
+      <ul class="dot">
+        <li>上午西班牙语课，学美食与点餐的相关词汇。</li>
+        <li>午餐后品尝西班牙传统小吃，体验地道西班牙美食，把课上学的点餐句子用起来。营期全程不安排含酒精的饮品和活动。</li>
+      </ul>
+      <div class="strip" style="grid-template-columns:repeat(4,1fr)">
+        <figure class="fig"><img src="assets/churros.jpg" alt=""><figcaption>西班牙油条配热巧克力</figcaption></figure>
+        <figure class="fig"><img src="assets/arroz.jpg" alt=""><figcaption>海鲜饭</figcaption></figure>
+        <figure class="fig"><img src="assets/zarzuela.jpg" alt=""><figcaption>海鲜炖锅</figcaption></figure>
+        <figure class="fig"><img src="assets/bacalao.jpg" alt=""><figcaption>番茄炖鳕鱼</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="day">
+    <div class="dh"><span class="dn">D7</span><h2>语言学习与户外体验</h2><span class="es">Aire libre y arte</span></div>
+    <div class="body">
+      <ul class="dot">
+        <li>上午西班牙语课，巩固这几天学到的知识点。</li>
+        <li>午餐后体验骑马或高尔夫（二选一）；晚上可选观看舞台剧或歌剧（二选一）。</li>
+      </ul>
+      <div class="strip" style="grid-template-columns:1fr 1fr 1fr 1fr">
+        <figure class="fig" style="grid-column:span 2"><img src="assets/golf.jpg" alt=""><figcaption>高尔夫体验</figcaption></figure>
+        <figure class="fig" style="grid-column:span 2"><img src="assets/stage.jpg" alt="" style="object-position:50% 40%"><figcaption>舞台演出</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">12</span></div>
+</section>
+
+<!-- 13 days -->
+<section class="page std days">
+  <div class="ph"><div class="eyebrow">05 · Día a día</div><h1>每日安排</h1><div class="sub">第 8—10 天：古城一日游与马德里</div><div class="rule"><i></i><i></i></div></div>
+  <div class="day">
+    <div class="dh"><span class="dn">D8</span><h2>周边古城一日游</h2><span class="es">Excursión</span></div>
+    <div class="body">
+      <ul class="dot">
+        <li>前往阿维拉、塞戈维亚或托莱多一日游（三选一，当天往返），游览古城区和历史街区，户外野餐。</li>
+        <li>单程车程：阿维拉约 1 小时，塞戈维亚约 2 小时，托莱多约 2.5—3 小时。</li>
+      </ul>
+      <div class="strip" style="grid-template-columns:repeat(3,1fr)">
+        <figure class="fig"><img src="assets/avila.jpg" alt=""><figcaption>阿维拉古城墙</figcaption></figure>
+        <figure class="fig"><img src="assets/seg_alcazar.jpg" alt=""><figcaption>塞戈维亚城堡</figcaption></figure>
+        <figure class="fig"><img src="assets/toledo_view.jpg" alt="" style="object-position:50% 45%"><figcaption>托莱多古城</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="day">
+    <div class="dh"><span class="dn">D9</span><h2>自由活动</h2><span class="es">Día libre</span></div>
+    <div class="body">
+      <ul class="dot"><li>整理行李；在带队老师陪同下自由购物、选购伴手礼。</li></ul>
+    </div>
+  </div>
+  <div class="day">
+    <div class="dh"><span class="dn">D10</span><h2>马德里文化行与返程</h2><span class="es">Madrid y regreso</span></div>
+    <div class="body">
+      <ul class="dot">
+        <li>乘车前往马德里（约 2.5 小时），游览太阳门广场、丽池公园、西班牙广场、马德里王宫等。</li>
+        <li>随后前往机场，搭乘返程航班。游览时长视返程航班时间而定。</li>
+      </ul>
+      <div class="strip" style="grid-template-columns:repeat(4,1fr)">
+        <figure class="fig"><img src="assets/mad_sol.jpg" alt=""><figcaption>太阳门广场</figcaption></figure>
+        <figure class="fig"><img src="assets/mad_retiro.jpg" alt=""><figcaption>丽池公园</figcaption></figure>
+        <figure class="fig"><img src="assets/mad_plaza.jpg" alt=""><figcaption>西班牙广场</figcaption></figure>
+        <figure class="fig"><img src="assets/mad_palace.jpg" alt=""><figcaption>马德里王宫</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">13</span></div>
+</section>
+
+<!-- 13 Salamanca -->
+<section class="page std city">
+  <div class="ph"><div class="eyebrow">06 · Las ciudades</div><h1>萨拉曼卡：金色之城，学术圣地</h1><div class="sub">营地所在，十天里住得最久的城市</div><div class="rule"><i></i><i></i></div></div>
+  <div class="fig hero"><img src="assets/sal_cat.jpg" alt="" style="object-position:50% 38%"></div>
+  <p class="intro">萨拉曼卡位于西班牙西北部的卡斯蒂利亚-莱昂自治区，古罗马的“白银之路”曾经过这里，罗马桥至今横跨托尔梅斯河。1218 年，萨拉曼卡大学在这里创办；黄金时代，银匠式建筑在城中兴盛。1988 年，萨拉曼卡老城列入《世界遗产名录》。</p>
+  <div class="lm">
+    <div class="card"><figure class="fig"><img src="assets/sal_uni.jpg" alt="" style="height:38mm"></figure><div><h3>萨拉曼卡大学</h3><p>1254 年获卡斯蒂利亚国王阿方索十世颁发特许状，1255 年获教皇亚历山大四世承认，学位通行整个基督教世界。主楼立面上藏着一只小青蛙，是游客必找的打卡点。</p></div></div>
+    <div class="card"><figure class="fig"><img src="assets/sal_plaza.jpg" alt="" style="height:38mm"></figure><div><h3>主广场</h3><p>1729 年开工、1755 年建成的巴洛克式广场，四面拱廊相连，是全城人的“客厅”，夏夜格外热闹。</p></div></div>
+    <div class="card"><figure class="fig"><img src="assets/sal_cat_ext.jpg" alt="" style="height:38mm"></figure><div><h3>新、旧大教堂</h3><p>旧教堂始建于 12 世纪，以罗马式风格为主；新教堂 1513 年动工、1733 年完工，融合哥特式与巴洛克风格。两座教堂紧紧相连。</p></div></div>
+    <div class="card"><figure class="fig"><img src="assets/sal_conchas.jpg" alt="" style="height:38mm"></figure><div><h3>贝壳之家</h3><p>建于 15 世纪末至 16 世纪初，外墙装饰着 300 多枚扇贝壳，今天是对公众开放的公共图书馆。</p></div></div>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">14</span></div>
+</section>
+
+<!-- 14 Avila Segovia -->
+<section class="page std city2">
+  <div class="ph"><div class="eyebrow">06 · Las ciudades</div><h1>阿维拉与塞戈维亚</h1><div class="sub">第 8 天一日游可选城市</div><div class="rule"><i></i><i></i></div></div>
+  <div class="blk">
+    <figure class="fig"><img src="assets/avila.jpg" alt="" style="height:66mm;object-position:50% 60%"><span class="lab">阿维拉古城墙</span></figure>
+    <div>
+      <h2>阿维拉：圣徒与石头之城<span class="es">Ávila</span></h2>
+      <p>阿维拉的城墙建于 11 世纪末至 14 世纪，全长约 2.5 公里，有 80 多座半圆形塔楼和 9 座城门，是欧洲保存最完整的中世纪城墙之一，部分城墙步道可以登上去走一走。这里也是圣女大德兰（Santa Teresa de Jesús，1515—1582）的故乡。1985 年，阿维拉古城及城外教堂列入《世界遗产名录》。</p>
+      <p class="see"><span class="tag">古城墙</span><span class="tag">阿维拉大教堂</span><span class="tag">圣特雷莎修道院</span></p>
+    </div>
+  </div>
+  <div class="blk">
+    <div class="row">
+      <div>
+        <h2>塞戈维亚：世界遗产之城<span class="es">Segovia</span></h2>
+        <p>罗马水道桥约建于公元 1 世纪末至 2 世纪初，从约 15 公里外的山区引水进城。它用约 2 万块花岗岩方石干砌而成，石块之间不用灰浆，最高处约 28 米，近两千年后依然屹立在城中心。1474 年，伊莎贝拉一世在塞戈维亚即位为卡斯蒂利亚女王。1985 年，塞戈维亚古城及其水道桥列入《世界遗产名录》。</p>
+        <p class="see"><span class="tag">罗马水道桥</span><span class="tag">阿尔卡萨尔城堡</span><span class="tag">塞戈维亚大教堂</span></p>
+      </div>
+      <figure class="fig"><img src="assets/seg_alcazar.jpg" alt="" style="height:44mm"><figcaption>阿尔卡萨尔城堡夜景</figcaption></figure>
+    </div>
+    <figure class="fig"><img src="assets/aqueduct2.jpg" alt="" style="height:58mm;object-position:50% 50%"><span class="lab">塞戈维亚罗马水道桥</span></figure>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">15</span></div>
+</section>
+
+<!-- 15 Toledo Madrid -->
+<section class="page std city2">
+  <div class="ph"><div class="eyebrow">06 · Las ciudades</div><h1>托莱多与马德里</h1><div class="sub">千年古都与西班牙首都</div><div class="rule"><i></i><i></i></div></div>
+  <div class="blk">
+    <div class="row" style="grid-template-columns:52mm 1fr">
+      <figure class="fig"><img src="assets/toledo_cat.jpg" alt="" style="height:70mm;object-position:50% 40%"><figcaption>托莱多大教堂</figcaption></figure>
+      <div>
+        <h2>托莱多：三种文化之城<span class="es">Toledo</span></h2>
+        <p>托莱多建在塔霍河三面环绕的山丘上，曾是西哥特王国的都城。基督教、伊斯兰教和犹太教文化在这里交汇，留下了“三种文化之城”的美名，1986 年列入《世界遗产名录》。</p>
+        <p>托莱多大教堂（Catedral Primada de Toledo）是西班牙首席大主教座堂，1226 年动工、1493 年基本完工，是西班牙哥特式建筑的代表作。</p>
+        <p class="see"><span class="tag">托莱多大教堂</span><span class="tag">古城街巷</span><span class="tag">塔霍河观景台</span></p>
+      </div>
+    </div>
+  </div>
+  <div class="blk">
+    <figure class="fig"><img src="assets/palace.jpg" alt="" style="height:72mm;object-position:50% 45%"><span class="lab">马德里王宫</span></figure>
+    <div>
+      <h2>马德里：西班牙首都<span class="es">Madrid</span></h2>
+      <p>马德里是西班牙首都和最大城市。9 世纪，摩尔人在这里修建要塞；1561 年，费利佩二世把宫廷迁到马德里。马德里王宫就建在当年要塞的位置上：1734 年旧王宫失火被毁，费利佩五世下令重建，新宫 1738 年奠基，1764 年卡洛斯三世入住。为防火灾，新宫以石材和砖为主体，有 3,400 多个房间，是西欧面积最大的王宫之一，今天主要用于国家典礼。2021 年，普拉多大道与丽池公园一带列入《世界遗产名录》。</p>
+      <p class="see"><span class="tag">马德里王宫</span><span class="tag">普拉多博物馆</span><span class="tag">丽池公园</span><span class="tag">太阳门广场</span></p>
+    </div>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">16</span></div>
+</section>
+
+<!-- 16 culture -->
+<section class="page std cult">
+  <div class="ph"><div class="eyebrow">07 · Cultura española</div><h1>西班牙文化符号与国民名片</h1><div class="sub">课堂外，用五感认识西班牙</div><div class="rule"><i></i><i></i></div></div>
+  <div class="item">
+    <figure class="fig"><img src="assets/flamenco.jpg" alt="" style="object-position:50% 30%"></figure>
+    <div>
+      <h2>弗拉门戈<span class="es">Flamenco</span></h2>
+      <p>弗拉门戈是西班牙南部安达卢西亚地区的传统艺术，把歌唱、舞蹈和吉他演奏融为一体，在吉卜赛人、摩尔人、犹太人和当地文化的交融中逐渐形成。</p>
+      <p>2010 年，弗拉门戈列入联合国教科文组织《人类非物质文化遗产代表作名录》。它热烈又深情，是西班牙最有代表性的艺术名片之一。营期第 4 天，同学们会亲身上一堂弗拉门戈舞蹈课。</p>
+    </div>
+  </div>
+  <div class="item rev">
+    <div>
+      <h2>西班牙海鲜饭<span class="es">Paella</span></h2>
+      <p>Paella 源自西班牙东部的瓦伦西亚地区。摩尔人统治时期，水稻在当地广泛种植；最早，农民和渔民在田边用大平底锅煮饭，传统的瓦伦西亚饭放的是鸡肉、兔肉和豆角，海鲜版本是后来在沿海流行起来的。</p>
+      <p>今天，它是世界上辨识度最高的西班牙菜之一，也是家庭聚会和节日里的主角。</p>
+    </div>
+    <figure class="fig"><img src="assets/paella.jpg" alt="" style="height:66mm;object-position:50% 100%"></figure>
+  </div>
+  <h2 style="margin-top:-1mm">更多西班牙味道</h2>
+  <div class="snack">
+    <figure class="fig"><img src="assets/churros.jpg" alt=""><figcaption>Churros：油条蘸热巧克力</figcaption></figure>
+    <figure class="fig"><img src="assets/arroz.jpg" alt=""><figcaption>Arroz：各式米饭</figcaption></figure>
+    <figure class="fig"><img src="assets/zarzuela.jpg" alt=""><figcaption>Zarzuela：海鲜炖锅</figcaption></figure>
+    <figure class="fig"><img src="assets/bacalao.jpg" alt=""><figcaption>Bacalao：番茄炖鳕鱼</figcaption></figure>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">17</span></div>
+</section>
+
+<!-- 17 life -->
+<section class="page std life2">
+  <div class="ph"><div class="eyebrow">08 · Alojamiento y vida diaria</div><h1>住宿与生活</h1><div class="sub">住进西班牙家庭，在生活里学西语</div><div class="rule"><i></i><i></i></div></div>
+  <div class="top">
+    <div>
+      <div class="blk"><h2>住的放心：寄宿家庭，温暖又安全</h2><p>学员全程入住西班牙寄宿家庭，深度融入当地生活，在真实语境中提升西语。所有寄宿家庭都经过严格筛选，口碑良好、安全有保障，让同学们在异国他乡也能感受到家的温暖。</p></div>
+      <div class="blk"><h2>吃的安心：营养均衡，品尝当地风味</h2><p>每天提供营养均衡、荤素搭配的午餐，同时安排西班牙风味点心，让同学们在学语言的同时，体验当地饮食文化。如有食物过敏、宗教或其他特殊饮食需求，请在报名时说明。</p></div>
+    </div>
+    <figure class="fig"><img src="assets/riverside.jpg" alt=""><figcaption>托尔梅斯河畔的课余时光</figcaption></figure>
+  </div>
+  <h2>典型的一天</h2>
+  <div class="flow">
+    <div><b>上午</b>西班牙语课</div>
+    <div><b>中午</b>营养午餐</div>
+    <div><b>下午</b>城市探索、文化体验</div>
+    <div><b>晚上</b>回到寄宿家庭，或观看可选演出</div>
+  </div>
+  <h2>西班牙生活小常识</h2>
+  <div class="facts">
+    <div class="card"><h3>时差</h3><p>西班牙夏季比北京时间晚 6 小时：北京 18:00，马德里是 12:00。和家里视频，选国内晚上、西班牙下午的时段最方便。</p></div>
+    <div class="card"><h3>用餐时间</h3><p>西班牙人午餐通常在 14:00 前后，晚餐常在 21:00 以后，比国内晚不少，可以带点小零食。</p></div>
+    <div class="card"><h3>气候</h3><p>7 月的萨拉曼卡白天常在 30 ℃ 上下，早晚凉爽，常常不到 15 ℃，昼夜温差大；阳光强，要注意防晒和补水。</p></div>
+    <div class="card"><h3>用电与货币</h3><p>电压 230 V，使用欧标两圆孔插头（C/F 型），需要带转换插头。货币为欧元（€），带少量现金和可在境外使用的银行卡。</p></div>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">18</span></div>
+</section>
+
+<!-- 18 safety -->
+<section class="page std safe">
+  <div class="ph"><div class="eyebrow">09 · Seguridad</div><h1>安全保障</h1><div class="sub">用心护航，安心学西语赴西班牙</div><div class="rule"><i></i><i></i></div></div>
+  <div class="grid">
+    <div class="card"><h3>全程陪同</h3><p>每项活动都有陪同人员负责，专业老师 24 小时在线响应，随时处理突发状况。自由活动也在带队老师陪同下进行。</p></div>
+    <div class="card"><h3>住宿安全</h3><p>寄宿家庭经过严格筛选，口碑良好、安全有保障。同学们要记住寄宿家庭的地址和联系电话。</p></div>
+    <div class="card"><h3>未成年人保护</h3><p>西班牙法律禁止向未满 18 岁的人出售酒精饮料和烟草。营期全程不安排任何含酒精的饮品或活动。</p></div>
+    <div class="card"><h3>城市安全</h3><p>萨拉曼卡、阿维拉、塞戈维亚是治安良好的旅游城市。马德里等大城市的景点、地铁和人多的地方要提防扒窃，贵重物品不外露。</p></div>
+  </div>
+  <div class="sos">
+    <div><b>112</b><span>西班牙紧急求助电话<br>警察、急救、消防，免费拨打</span></div>
+    <div><b>+86-10-12308</b><span>外交部全球领事保护与<br>服务应急热线（24 小时），<br>备用 +86-10-65612308</span></div>
+    <div><b class="zh">中国驻西班牙使馆</b><span>领事保护与协助电话<br>请在出发前到使馆官网<br>核对最新号码</span></div>
+  </div>
+  <div class="rules card">
+    <h2>学员安全守则</h2>
+    <ol>
+      <li>不单独离队，活动中跟紧老师和同伴。</li>
+      <li>护照原件和复印件分开放，手机里存一份照片。</li>
+      <li>手机随时保持电量和畅通，存好老师和寄宿家庭的电话。</li>
+      <li>不跟陌生人走，不接受陌生人的饮料和食物。</li>
+      <li>遵守寄宿家庭的作息和家规，晚上按时回家。</li>
+      <li>身体不舒服、遇到麻烦，第一时间告诉老师。</li>
+    </ol>
+  </div>
+  <div class="parent card">
+    <h2>请家长配合</h2>
+    <ul class="dot">
+      <li>报名时如实填写孩子的健康状况、过敏史、饮食禁忌和长期用药。</li>
+      <li>提前办好未成年人出境和签证所需的授权、公证材料（见第 20 页）。</li>
+      <li>和孩子约定固定的联系时间，营期内保持电话畅通。</li>
+      <li>出发前和孩子一起读一遍本页的安全守则。</li>
+    </ul>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">19</span></div>
+</section>
+
+<!-- 19 apply & visa -->
+<section class="page std visa2">
+  <div class="ph"><div class="eyebrow">10 · Inscripción y visado</div><h1>报名与签证</h1><div class="sub">申根短期签证要点（2026 年 12 月更新）</div><div class="rule"><i></i><i></i></div></div>
+  <div class="steps">
+    <div><b>1</b>咨询报名</div>
+    <div><b>2</b>签订合同<br>并缴费</div>
+    <div><b>3</b>准备签证<br>材料</div>
+    <div><b>4</b>预约并递交<br>签证申请</div>
+    <div><b>5</b>等待结果<br>（约 15 天）</div>
+    <div><b>6</b>出发</div>
+  </div>
+  <table class="visa">
+    <tr><th>签证类型</th><td>申根短期签证（C 类），向西班牙申请</td></tr>
+    <tr><th>递交时间</th><td>出发前 6 个月以内、最晚出发前 15 天递交。暑期是签证旺季，建议尽早预约。</td></tr>
+    <tr><th>办理地点</th><td>西班牙签证申请中心（BLS International），需提前网上预约，本人到场递交</td></tr>
+    <tr><th>生物信息</th><td>递交时采集面部图像和指纹；未满 12 岁，或 59 个月内已采集过指纹的，免采指纹</td></tr>
+    <tr><th>审理时间</th><td>一般 15 个自然日；需要面谈或补充材料时，最长可延至 45 天</td></tr>
+    <tr><th>签证费</th><td>12 岁及以上 90 欧元；6—11 岁 45 欧元；5 岁及以下免费。签证中心另收服务费</td></tr>
+    <tr><th>护照</th><td>离开申根区时剩余有效期不少于 3 个月，至少 2 页空白页，签发时间不超过 10 年</td></tr>
+    <tr><th>旅行医疗保险</th><td>保额不低于 3 万欧元，覆盖整个申根区和全部行程，包括紧急医疗和医疗转运回国</td></tr>
+  </table>
+  <div class="two">
+    <div class="card"><h3>未成年人另需准备</h3>
+      <ul class="dot">
+        <li>出生证明（原件和复印件）</li>
+        <li>签证申请表由父母一方签字，申请由法定监护人递交</li>
+        <li>父母不同行时：父母签署的出行授权书，经公证并办理海牙认证（附译文）</li>
+        <li>父母的身份证件复印件</li>
+      </ul>
+      <p class="note">各领区要求略有不同，请以所在领区签证中心的最新材料清单为准。</p>
+    </div>
+    <div class="card"><h3>认证与入境新规</h3>
+      <ul class="dot">
+        <li><b>海牙认证：</b>中国自 2023 年 11 月 7 日起适用《取消外国公文书认证要求的公约》，公证书办理海牙认证（Apostille）即可，不用再办领事认证。</li>
+        <li><b>EES：</b>欧盟出入境系统 2026 年 4 月 10 日起全面运行，入境时在边检登记面部图像和指纹，护照不再盖章。</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note" style="margin-top:3mm">资料来源：西班牙驻华使领馆申根签证页面、欧盟委员会出入境系统页面，2026 年 12 月查阅。签证政策可能调整，以官方最新公布为准。</p>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">20</span></div>
+</section>
+
+<!-- 20 fees -->
+<section class="page std fee">
+  <div class="ph"><div class="eyebrow">11 · Precio y condiciones</div><h1>费用说明</h1><div class="sub">报名须知：为解锁西语技能做好准备</div><div class="rule"><i></i><i></i></div></div>
+  <div class="price">
+    <div class="big"><small>Precio 2027</small>待公布</div>
+    <p>2027 年项目费用以正式报价为准。签证费、境外旅行医疗保险等是否包含，以报名合同为准。</p>
+  </div>
+  <div class="col">
+    <div class="card in"><h2>费用包含</h2>
+      <ul class="dot">
+        <li>往返国际机票（经济舱，不保证全部为直飞航班）</li>
+        <li>营期内统一安排的餐饮、住宿、交通和课程</li>
+        <li>行程内的景点门票和参观费用</li>
+        <li>营期内的公共交通</li>
+        <li>向导小费</li>
+      </ul>
+    </div>
+    <div class="card out"><h2>费用不包含</h2>
+      <ul class="dot">
+        <li>护照办理费、通讯费</li>
+        <li>学员从各地往返出发机场的交通费</li>
+        <li>前往签证中心采集指纹、递交材料产生的食宿和交通费</li>
+        <li>学员个人原因产生的费用，包括但不限于洗衣费、通讯费、收费电视节目、个人伤病医疗费及往返医院的交通费、寄回个人遗失物品的费用</li>
+        <li>因个人疏忽、违章或违法，给境外学校、寄宿家庭、酒店造成损失的赔偿费</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card extra"><h2>另外付费项目</h2>
+    <ul class="dot">
+      <li>行李超重的托运费、保管费</li>
+      <li>交通延误、罢工、天气、机械故障等不可抗力导致的额外费用</li>
+      <li>行程中的自费餐</li>
+      <li>个人消费：洗衣、理发、电话、收费电视、饮品、购物等</li>
+      <li>自由活动期间的用车服务</li>
+      <li>自然因素、政策性调价等不可抗力造成行程调整而新增的费用</li>
+      <li>出入境时个人物品的海关税费</li>
+    </ul>
+  </div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">21</span></div>
+</section>
+
+<!-- 21 checklist -->
+<section class="page std chk">
+  <div class="ph"><div class="eyebrow">12 · Antes de viajar</div><h1>行前准备清单</h1><div class="sub">打包前对照勾一勾</div><div class="rule"><i></i><i></i></div></div>
+  <div class="grid">
+    <div class="card"><h3><i>1</i>证件资料</h3><ul class="box">
+      <li>护照（贴好申根签证）</li><li>机票行程单、保险单</li><li>出生证明、出行授权书的复印件</li><li>证件复印件与原件分开放，手机里存照片</li><li>紧急联系卡：老师、寄宿家庭、家长电话</li></ul></div>
+    <div class="card"><h3><i>2</i>衣物用品</h3><ul class="box">
+      <li>夏装 + 一件薄外套（早晚凉）</li><li>舒适的步行鞋，骑马时穿的长裤</li><li>帽子、墨镜、防晒霜</li><li>泳衣、水杯、小背包</li><li>个人洗漱用品</li></ul></div>
+    <div class="card"><h3><i>3</i>电子设备</h3><ul class="box">
+      <li>手机和充电器</li><li>欧标转换插头（两圆孔，C/F 型）</li><li>充电宝：必须随身携带，不能托运</li><li>开通国际漫游，或准备欧洲电话卡</li></ul></div>
+    <div class="card"><h3><i>4</i>药品</h3><ul class="box">
+      <li>常用药：感冒、肠胃、晕车药，创可贴</li><li>长期服用的药带足量，附英文或西文的处方说明</li><li>过敏史、病史提前告知老师</li></ul></div>
+    <div class="card"><h3><i>5</i>钱和卡</h3><ul class="box">
+      <li>少量欧元现金</li><li>可在境外使用的银行卡</li><li>零花钱预算提前和家长商量好</li></ul></div>
+    <div class="card"><h3><i>6</i>学习与心意</h3><ul class="box">
+      <li>笔记本和笔（教材由项目提供）</li><li>给寄宿家庭的一份有中国特色的小礼物</li><li>出发前复习一遍第 8 页的随身西语卡</li></ul></div>
+  </div>
+  <div class="count card">
+    <h2>出发前倒计时（建议）</h2>
+    <div class="cd">
+      <div><b>4–6 个月</b>报名签约；检查护照有效期，不够就先换发</div>
+      <div><b>2–4 个月</b>办出生证明、出行授权书的公证和海牙认证，预约签证</div>
+      <div><b>1–2 个月</b>递交签证申请（最晚出发前 15 天）</div>
+      <div><b>1–2 周</b>确认航班和保险，对照清单打包</div>
+      <div><b>出发当天</b>证件随身带好，提前到机场</div>
+    </div>
+  </div>
+  <p class="note2">托运行李的重量和尺寸以航空公司规定为准；液体、锂电池等随身携带的物品请提前查看航空公司和机场的安检要求。</p>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">22</span></div>
+</section>
+
+<!-- 22 faq -->
+<section class="page std faq">
+  <div class="ph"><div class="eyebrow">12 · Preguntas frecuentes</div><h1>常见问题</h1><div class="sub">家长和同学最常问的 8 个问题</div><div class="rule"><i></i><i></i></div></div>
+  <div class="q"><h3><i>Q1</i>完全没学过西语，可以参加吗？</h3><p>可以。项目面向零基础和入门级的同学，按西语水平调整教学节奏；中文老师会帮零基础同学入门。出发前把第 8 页的随身西语卡读熟，会更快进入状态。</p></div>
+  <div class="q"><h3><i>Q2</i>有老师全程陪同吗？</h3><p>每项活动都有陪同人员负责，专业老师 24 小时在线响应。自由活动也在带队老师陪同下进行。具体的带队安排以出团通知为准。</p></div>
+  <div class="q"><h3><i>Q3</i>住寄宿家庭会不会不习惯？</h3><p>寄宿家庭都经过严格筛选。西班牙家庭热情好客，作息比国内晚，同学们入乡随俗、主动交流，往往能收获很好的友谊。有饮食禁忌或过敏，请报名时说明。</p></div>
+  <div class="q"><h3><i>Q4</i>在西班牙生病了怎么办？</h3><p>第一时间告诉老师，老师 24 小时响应、协助就医。申根签证要求购买保额不低于 3 万欧元的旅行医疗保险；个人伤病医疗费不在项目费用内，保险报销范围以保单为准。</p></div>
+  <div class="q"><h3><i>Q5</i>怎么和家里联系？</h3><p>开通国际漫游或使用欧洲电话卡即可。西班牙夏季比北京时间晚 6 小时，国内晚上 9 点是西班牙下午 3 点。</p></div>
+  <div class="q"><h3><i>Q6</i>需要办理 ETIAS 吗？</h3><p>不需要。ETIAS 是欧盟面向免签入境旅客的旅行授权；中国公民持申根签证入境，不用另外办理。入境时需在边检登记 EES 生物信息。</p></div>
+  <div class="q"><h3><i>Q7</i>结营会有证书吗？</h3><p>有。结营时颁发结营证书，附老师对每位同学的个性化评语，另有合影纪念册。</p></div>
+  <div class="q"><h3><i>Q8</i>2027 年的日期和价格什么时候公布？</h3><p>以正式通知为准。想第一时间了解，欢迎扫描封底二维码咨询。</p></div>
+  <div class="pf"><span>2027 西班牙暑期游学白皮书 · Verano en España 2027</span><span class="pn">23</span></div>
+</section>
+
+<!-- 23 back -->
+<section class="page back">
+  <div class="poem">夏日的课堂会落幕，但西语的力量，<br>会陪你奔赴伊比利亚的阳光。<br>那些练过的实景对话、记住的高频词汇、听过的街头故事，<br>都会成为这趟旅行里最珍贵的收获。<br>以语为翼，畅游西班牙；以夏为始，遇见更广阔的世界。</div>
+  <div class="stripe"></div>
+  <div class="hello"><div class="zh">西语为翼，奔赴西班牙的夏日美好</div><div class="es">¡Que tengas un buen viaje por España!</div></div>
+  <div class="qr"><img src="assets/qr.png" alt="微信二维码"><div>扫码获取更多资讯</div></div>
+  <div class="credit">图片署名（来自 Wikimedia Commons，已裁切）<br>
+封面：“Salamanca Capital - 131”，摄影 Luis Rogelio HM，CC BY-SA 2.0<br>
+第 6 页：“Portugal e Espanha DSC04626”，摄影 Bernardo Baggio，CC BY 2.0；“Salamanca, Puente Romano”，摄影 liakada-web，CC BY 2.0<br>
+第 13、15 页：“Avila with its 11th - 14th cent. walls (4)”，摄影 Richard Mortel，CC BY 2.0<br>
+许可协议：creativecommons.org/licenses/by/2.0 与 creativecommons.org/licenses/by-sa/2.0。其余图片为机构提供及原夏令营资料素材。<br>
+信息更新至 2026 年 12 月，以官方最新公布为准。</div>
+</section>
+
+</body>
+</html>
